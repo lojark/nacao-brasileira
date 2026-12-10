@@ -464,11 +464,11 @@ footer{background:#05090d!important;border-top:1px solid #1c3326}
 </style>
 
 
-<div class="trust"><div class="wrap"><span data-en="Fast in-game delivery · Instant Pix · Wheels from R$ 2.99">Entrega rápida no jogo · Pix na hora · Roletas desde R$ 2,99</span></div></div>
+<div class="trust"><div class="wrap"><span data-en="Fast in-game delivery · Instant Pix · Wheels from R$ 2.99" data-es="Entrega rápida en el juego · Pix al instante · Ruletas desde R$ 2,99">Entrega rápida no jogo · Pix na hora · Roletas desde R$ 2,99</span></div></div>
 <header><div class="wrap">
-  <a class="arkbox" href="#" aria-label="Início">ARK</a>
+  <a class="nblogo" href="#" aria-label="Início"><img src="img/logo-nb.webp" alt="Nação Brasileira"></a>
   <div class="t"><h1>Nação Brasileira</h1><p>ARK 2.0 • LOJA</p></div>
-  <nav class="topnav"><a href="#" data-en="Home">Início</a><a href="#catalogo" data-en="Catalog">Catálogo</a><a href="roleta/" data-en="Wheels">Roletas</a><a href="#como" data-en="How to buy">Como comprar</a></nav>
+  <nav class="topnav"><a href="#" data-en="Home" data-es="Inicio">Início</a><a href="#catalogo" data-en="Catalog" data-es="Catálogo">Catálogo</a><a href="roleta/" data-en="Wheels" data-es="Ruletas">Roletas</a><a href="#como" data-en="How to buy" data-es="Cómo comprar">Como comprar</a></nav>
   <div class="hicons"><a href="#catalogo" id="hSearch" aria-label="Buscar"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a><a href="#cart" id="hBag" aria-label="Carrinho"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 14H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><b id="hCount">0</b></a></div>
   <a class="tix" id="tixBtn" href="#"></a>
   <button class="lang" id="langBtn" type="button"></button>
@@ -480,7 +480,7 @@ footer{background:#05090d!important;border-top:1px solid #1c3326}
 </section>
 <div class="ticker" aria-hidden="true"><div><span>Sobreviva</span><i>◆</i><span>Conquiste</span><i>◆</i><span>Evolua sua tribo</span><i>◆</i><span>Nação Brasileira</span><i>◆</i><span>Sobreviva</span><i>◆</i><span>Conquiste</span><i>◆</i><span>Evolua sua tribo</span><i>◆</i><span>Nação Brasileira</span><i>◆</i><span>Sobreviva</span><i>◆</i><span>Conquiste</span><i>◆</i><span>Evolua sua tribo</span><i>◆</i><span>Nação Brasileira</span><i>◆</i><span>Sobreviva</span><i>◆</i><span>Conquiste</span><i>◆</i><span>Evolua sua tribo</span><i>◆</i><span>Nação Brasileira</span><i>◆</i></div></div>
 <section class="deals" hidden><div class="wrap">
-  <div class="dh"><h2 data-en="Best deals &lt;small&gt;SWIPE&lt;/small&gt;">Melhores ofertas <small>ARRASTE</small></h2><div class="nav"><button id="dPrev" aria-label="Anterior">‹</button><button id="dNext" aria-label="Próximo">›</button></div></div>
+  <div class="dh"><h2 data-en="Best deals &lt;small&gt;SWIPE&lt;/small&gt;" data-es="Mejores ofertas &lt;small&gt;DESLIZA&lt;/small&gt;">Melhores ofertas <small>ARRASTE</small></h2><div class="nav"><button id="dPrev" aria-label="Anterior">‹</button><button id="dNext" aria-label="Próximo">›</button></div></div>
   <div class="track" id="deals" tabindex="0" aria-label="Melhores ofertas"></div>
   <div class="dots" id="dots"></div>
 </div></section>
@@ -488,43 +488,47 @@ footer{background:#05090d!important;border-top:1px solid #1c3326}
 <section class="cadsec" id="cadastro"><div class="wrap"><div class="cadbox">
   <div class="ct"><h2>Faça parte da <em>Nação</em></h2>
   <p>Entre no Discord da Nação Brasileira: avisos, eventos, sorteios e suporte da equipe.</p></div>
-  <a href="https://discord.gg/n9CgZv8Xg" target="_blank" rel="noopener">💬 Entrar no Discord</a>
+  <a href="https://discord.gg/yvUef7Tj7" target="_blank" rel="noopener">💬 Entrar no Discord</a>
 </div></div></section>
-<div class="bigt wrap" id="catalogo"><small data-en="Full catalog">Catálogo completo</small><h2 data-en="Choose your &lt;em&gt;product&lt;/em&gt;">Escolha seu <em>produto</em></h2><p data-en="Dinos, VIP, Amber, materials, skins and artifacts. Pay with Pix and pick your delivery time.">Dinos, kits VIP, Âmbar, materiais, skins e artefatos. Pague no Pix e escolha o horário da entrega.</p></div>
+<section class="fidel wrap" id="fidelidade" aria-label="Cartão fidelidade"><div class="fbox">
+  <div class="ftxt"><small data-en="Loyalty card" data-es="Tarjeta de fidelidad">Cartão fidelidade</small><h2 data-en="Buy 5 times, &lt;em&gt;get 1 free&lt;/em&gt;" data-es="Compra 5 veces, &lt;em&gt;gana 1 ítem&lt;/em&gt;">Compre 5 vezes, <em>ganhe 1 item</em></h2><p id="fidMsg"></p></div>
+  <div class="fstamps" id="fidStamps"></div>
+</div></section>
+<div class="bigt wrap" id="catalogo"><small data-en="Full catalog" data-es="Catálogo completo">Catálogo completo</small><h2 data-en="Choose your &lt;em&gt;product&lt;/em&gt;" data-es="Elige tu &lt;em&gt;producto&lt;/em&gt;">Escolha seu <em>produto</em></h2><p data-en="Dinos, VIP, Amber, materials, skins and artifacts. Pay with Pix and pick your delivery time." data-es="Dinos, VIP, Ámbar, materiales, skins y artefactos. Paga con Pix y elige el horario de entrega.">Dinos, kits VIP, Âmbar, materiais, skins e artefatos. Pague no Pix e escolha o horário da entrega.</p></div>
 <nav class="cats"><div class="wrap" id="cats"></div><div class="ftabs" id="ftabs" aria-label="Filtros"></div></nav>
 
 <main class="wrap" id="app">
   <div>
     <section>
-      <div class="step"><b>1</b><h2 data-en="Pick your items">Escolha os itens</h2><span id="count"></span></div>
+      <div class="step"><b>1</b><h2 data-en="Pick your items" data-es="Elige los ítems">Escolha os itens</h2><span id="count"></span></div>
       <div id="catalog"></div>
     </section>
   </div>
   <aside id="cart">
-    <div class="step"><b>2</b><h2 data-en="Your cart">Seu carrinho</h2></div>
+    <div class="step"><b>2</b><h2 data-en="Your cart" data-es="Tu carrito">Seu carrinho</h2></div>
     <div id="items"></div>
     <section id="agenda">
-      <div class="step"><b>3</b><h2 data-en="Schedule delivery">Marque a entrega</h2></div>
+      <div class="step"><b>3</b><h2 data-en="Schedule delivery" data-es="Agenda la entrega">Marque a entrega</h2></div>
       <div class="days" id="days"></div>
-      <div class="ownerbar" data-en="Owner mode: tap a free slot to block it, or a blocked one to free it. Customers only see free slots.">Modo dono: toque num horário livre para bloquear, ou num bloqueado para liberar. Clientes só veem os livres.</div>
+      <div class="ownerbar" data-en="Owner mode: tap a free slot to block it, or a blocked one to free it. Customers only see free slots." data-es="Modo dueño: toca un horario libre para bloquearlo, o uno bloqueado para liberarlo. Los clientes solo ven los libres.">Modo dono: toque num horário livre para bloquear, ou num bloqueado para liberar. Clientes só veem os livres.</div>
       <div id="slots"></div>
-      <div class="legend"><span><i style="background:var(--pixbg);border:1.5px solid var(--pix)"></i><span data-en="Free">Livre</span></span><span><i style="border:1px solid var(--line)"></i><span data-en="Taken">Já reservado</span></span><span><i style="border:1.5px dashed var(--soft)"></i><span data-en="Blocked">Bloqueado</span></span></div>
+      <div class="legend"><span><i style="background:var(--pixbg);border:1.5px solid var(--pix)"></i><span data-en="Free" data-es="Libre">Livre</span></span><span><i style="border:1px solid var(--line)"></i><span data-en="Taken" data-es="Reservado">Já reservado</span></span><span><i style="border:1.5px dashed var(--soft)"></i><span data-en="Blocked" data-es="Bloqueado">Bloqueado</span></span></div>
     </section>
     <div class="when no" id="when">Nenhum horário escolhido ainda.</div>
-    <div class="step fin"><b>4</b><h2 data-en="Check out">Finalize</h2></div>
-    <label for="cName" data-en="Your in-game nick &lt;span class=&quot;req&quot;&gt;*&lt;/span&gt;">Seu nick no jogo <span class="req">*</span></label><input id="cName" autocomplete="nickname" placeholder="Ex.: TriboDoNorte_Ana" data-en-ph="E.g.: NorthTribe_Ana" required><small class="nickhint" id="nickHint">Escreva <b>exatamente</b> como aparece no servidor. É com esse nick que você recebe a entrega e aparece no Hall da Fama.</small>
-    <label class="check" for="cNickOk"><input type="checkbox" id="cNickOk"> <span data-en="I confirm my nick is exactly the same as in the game">Confirmo que meu nick está igual ao do jogo</span></label>
-    <label for="cServer" data-en="Server">Servidor</label><select id="cServer"><option value="" data-en="Select...">Selecione...</option></select><a class="howjoin" href="#entrar" data-en="How to join the server?">Como entrar no servidor?</a>
-    <label class="check" for="cHall"><input type="checkbox" id="cHall"> <span data-en="Show me in the Hall of Fame (nick only, no amounts)">Quero aparecer no Hall da Fama (só o nick, sem valores)</span></label>
-    <label for="cPhone" data-en="Your WhatsApp">Seu WhatsApp</label><input id="cPhone" inputmode="tel" placeholder="(42) 9 0000-0000">
+    <div class="step fin"><b>4</b><h2 data-en="Check out" data-es="Finaliza">Finalize</h2></div>
+    <label for="cName" data-en="Your in-game nick &lt;span class=&quot;req&quot;&gt;*&lt;/span&gt;" data-es="Tu nick en el juego &lt;span class=&quot;req&quot;&gt;*&lt;/span&gt;">Seu nick no jogo <span class="req">*</span></label><input id="cName" autocomplete="nickname" placeholder="Ex.: TriboDoNorte_Ana" data-en-ph="E.g.: NorthTribe_Ana" data-es-ph="Ej.: TriboDoNorte_Ana" required><small class="nickhint" id="nickHint">Escreva <b>exatamente</b> como aparece no servidor. É com esse nick que você recebe a entrega e aparece no Hall da Fama.</small>
+    <label class="check" for="cNickOk"><input type="checkbox" id="cNickOk"> <span data-en="I confirm my nick is exactly the same as in the game" data-es="Confirmo que mi nick es igual al del juego">Confirmo que meu nick está igual ao do jogo</span></label>
+    <label for="cServer" data-en="Server" data-es="Servidor">Servidor</label><select id="cServer"><option value="" data-en="Select..." data-es="Selecciona...">Selecione...</option></select><a class="howjoin" href="#entrar" data-en="How to join the server?" data-es="¿Cómo entrar al servidor?">Como entrar no servidor?</a>
+    <label class="check" for="cHall"><input type="checkbox" id="cHall"> <span data-en="Show me in the Hall of Fame (nick only, no amounts)" data-es="Quiero aparecer en el Salón de la Fama (solo el nick, sin valores)">Quero aparecer no Hall da Fama (só o nick, sem valores)</span></label>
+    <label for="cPhone" data-en="Your WhatsApp" data-es="Tu WhatsApp">Seu WhatsApp</label><input id="cPhone" inputmode="tel" placeholder="(42) 9 0000-0000">
     <div class="total"><span>Total</span><b id="total">R$ 0,00</b></div>
-    <button class="pay" id="payBtn" disabled><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l9 9-9 9-9-9z"/><path d="M8 12l4-4 4 4-4 4z" fill="currentColor"/></svg><span data-en="Pay with Pix">Pagar com Pix</span></button>
+    <button class="pay" id="payBtn" disabled><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l9 9-9 9-9-9z"/><path d="M8 12l4-4 4 4-4 4z" fill="currentColor"/></svg><span data-en="Pay with Pix" data-es="Pagar con Pix">Pagar com Pix</span></button>
     <p class="why" id="why"></p>
   </aside>
 </main>
 
 <section class="hall" id="hall"><div class="wrap">
-  <h2 data-en="Hall of &lt;em&gt;Fame&lt;/em&gt;">Hall da <em>Fama</em></h2>
+  <h2 data-en="Hall of &lt;em&gt;Fame&lt;/em&gt;" data-es="Salón de la &lt;em&gt;Fama&lt;/em&gt;">Hall da <em>Fama</em></h2>
   <p class="sub" id="hallSub"></p>
   <p class="prize" id="hallPrize"></p>
   <div class="gifts" id="hallGifts"></div>
@@ -532,30 +536,48 @@ footer{background:#05090d!important;border-top:1px solid #1c3326}
   <div id="hallBody"></div>
 </div></section>
 <section class="join" id="entrar"><div class="wrap">
-  <h2 data-en="How to join the &lt;em&gt;server&lt;/em&gt;">Como entrar no <em>servidor</em></h2>
-  <div class="cad"><b data-en="Step 1: sign up">1º passo: faça seu cadastro</b><span data-en="To join the servers you need to fill in the sign-up form first. It's quick (the form is in Portuguese).">Para entrar nos servidores é preciso preencher o cadastro antes. É rápido.</span><a class="cadbtn" href="#" target="_blank" rel="noopener" data-en="📝 Sign up">📝 Fazer cadastro</a></div>
-  <p class="sub" data-en="&lt;b&gt;Step 2:&lt;/b&gt; ARK Mobile has no direct join link. Copy the name and search for it in the game:"><b>2º passo:</b> no ARK Mobile não existe link que entra direto. Copie o nome e procure no jogo:</p>
+  <h2 data-en="How to join the &lt;em&gt;server&lt;/em&gt;" data-es="Cómo entrar al &lt;em&gt;servidor&lt;/em&gt;">Como entrar no <em>servidor</em></h2>
+  <div class="cad"><b data-en="Step 1: sign up" data-es="Paso 1: regístrate">1º passo: faça seu cadastro</b><span data-en="To join the servers you need to fill in the sign-up form first. It's quick (the form is in Portuguese)." data-es="Para entrar a los servidores primero debes llenar el registro. Es rápido (el formulario está en portugués).">Para entrar nos servidores é preciso preencher o cadastro antes. É rápido.</span><a class="cadbtn" href="#" target="_blank" rel="noopener" data-en="📝 Sign up" data-es="📝 Registrarme">📝 Fazer cadastro</a></div>
+  <p class="sub" data-en="&lt;b&gt;Step 2:&lt;/b&gt; ARK Mobile has no direct join link. Copy the name and search for it in the game:" data-es="&lt;b&gt;Paso 2:&lt;/b&gt; ARK Mobile no tiene enlace directo. Copia el nombre y búscalo en el juego:"><b>2º passo:</b> no ARK Mobile não existe link que entra direto. Copie o nome e procure no jogo:</p>
   <div class="srvs" id="srvList"></div>
-  <ol class="steps" data-en="&lt;li&gt;Open &lt;b&gt;ARK Mobile&lt;/b&gt; and tap &lt;b&gt;Play&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;Go to the &lt;b&gt;online servers&lt;/b&gt; list.&lt;/li&gt;&lt;li&gt;Tap search, paste the server name and tap &lt;b&gt;Join&lt;/b&gt;.&lt;/li&gt;"><li>Abra o <b>ARK Mobile</b> e toque em <b>Jogar</b>.</li><li>Entre na lista de <b>servidores online</b>.</li><li>Toque na busca, cole o nome do servidor e toque em <b>Entrar</b>.</li></ol>
-  <p class="sub"><span data-en="Can't find it?">Não achou?</span> <a id="joinHelp" target="_blank" rel="noopener" data-en="Message us on WhatsApp">Chame no WhatsApp</a> <span data-en="and we'll help.">que a gente ajuda.</span></p>
+  <ol class="steps" data-en="&lt;li&gt;Open &lt;b&gt;ARK Mobile&lt;/b&gt; and tap &lt;b&gt;Play&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;Go to the &lt;b&gt;online servers&lt;/b&gt; list.&lt;/li&gt;&lt;li&gt;Tap search, paste the server name and tap &lt;b&gt;Join&lt;/b&gt;.&lt;/li&gt;" data-es="&lt;li&gt;Abre &lt;b&gt;ARK Mobile&lt;/b&gt; y toca &lt;b&gt;Jugar&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;Entra en la lista de &lt;b&gt;servidores online&lt;/b&gt;.&lt;/li&gt;&lt;li&gt;Toca buscar, pega el nombre del servidor y toca &lt;b&gt;Unirse&lt;/b&gt;.&lt;/li&gt;"><li>Abra o <b>ARK Mobile</b> e toque em <b>Jogar</b>.</li><li>Entre na lista de <b>servidores online</b>.</li><li>Toque na busca, cole o nome do servidor e toque em <b>Entrar</b>.</li></ol>
+  <p class="sub"><span data-en="Can't find it?" data-es="¿No lo encuentras?">Não achou?</span> <a id="joinHelp" target="_blank" rel="noopener" data-en="Message us on WhatsApp" data-es="Escríbenos por WhatsApp">Chame no WhatsApp</a> <span data-en="and we'll help." data-es="y te ayudamos.">que a gente ajuda.</span></p>
 </div></section>
 <section class="como" id="como"><div class="wrap">
-  <small>Compra simples</small><h2>Como <em>comprar</em></h2>
+  <div class="i18n" data-en="&lt;small&gt;Easy purchase&lt;/small&gt;&lt;h2&gt;How to &lt;em&gt;buy&lt;/em&gt;&lt;/h2&gt;" data-es="&lt;small&gt;Compra fácil&lt;/small&gt;&lt;h2&gt;Cómo &lt;em&gt;comprar&lt;/em&gt;&lt;/h2&gt;"><small>Compra simples</small><h2>Como <em>comprar</em></h2></div>
   <div class="passos">
-    <div><b>01</b><h3>Escolha o item</h3><p>Coloque no carrinho e confira o preço.</p></div>
-    <div><b>02</b><h3>Marque a entrega</h3><p>Escolha o dia e o horário livre e informe seu nick.</p></div>
-    <div><b>03</b><h3>Pague com Pix</h3><p>QR Code ou copia e cola. Depois envie o comprovante no WhatsApp ou no Discord.</p></div>
+    <div class="i18n" data-en="&lt;div&gt;&lt;b&gt;01&lt;/b&gt;&lt;h3&gt;Pick the item&lt;/h3&gt;&lt;p&gt;Add it to the cart and check the price.&lt;/p&gt;&lt;/div&gt;" data-es="&lt;div&gt;&lt;b&gt;01&lt;/b&gt;&lt;h3&gt;Elige el ítem&lt;/h3&gt;&lt;p&gt;Ponlo en el carrito y revisa el precio.&lt;/p&gt;&lt;/div&gt;"><div><b>01</b><h3>Escolha o item</h3><p>Coloque no carrinho e confira o preço.</p></div></div>
+    <div class="i18n" data-en="&lt;div&gt;&lt;b&gt;02&lt;/b&gt;&lt;h3&gt;Book the delivery&lt;/h3&gt;&lt;p&gt;Pick a free day and time and enter your nick.&lt;/p&gt;&lt;/div&gt;" data-es="&lt;div&gt;&lt;b&gt;02&lt;/b&gt;&lt;h3&gt;Agenda la entrega&lt;/h3&gt;&lt;p&gt;Elige el día y un horario libre e indica tu nick.&lt;/p&gt;&lt;/div&gt;"><div><b>02</b><h3>Marque a entrega</h3><p>Escolha o dia e o horário livre e informe seu nick.</p></div></div>
+    <div class="i18n" data-en="&lt;div&gt;&lt;b&gt;03&lt;/b&gt;&lt;h3&gt;Pay with Pix&lt;/h3&gt;&lt;p&gt;QR code or copy and paste. Then send the receipt on WhatsApp or Discord.&lt;/p&gt;&lt;/div&gt;" data-es="&lt;div&gt;&lt;b&gt;03&lt;/b&gt;&lt;h3&gt;Paga con Pix&lt;/h3&gt;&lt;p&gt;Código QR o copia y pega. Luego envía el comprobante por WhatsApp o Discord.&lt;/p&gt;&lt;/div&gt;"><div><b>03</b><h3>Pague com Pix</h3><p>QR Code ou copia e cola. Depois envie o comprovante no WhatsApp ou no Discord.</p></div></div>
   </div>
-  <div class="pagto"><small>Pagamento</small><p>Chave Pix: <b>genifersantos2016@gmail.com</b></p><p>Comprovante no WhatsApp <b>+55 85 8547-9468</b> ou no Discord.</p></div>
+  <div class="pagto"><small>Pagamento</small><p data-en="Pix key:" data-es="Clave Pix:" style="display:inline">Chave Pix:</p><p style="display:inline"> <b>genifersantos2016@gmail.com</b></p><p>Comprovante no WhatsApp <b>+55 85 98547-9468</b> ou no Discord.</p></div>
 </div></section>
 <footer><div class="wrap"><span>Nação Brasileira ARK 2.0 · Respeite as regras. Fortaleça sua tribo.</span><span>Pagamento via Pix · Atendimento todos os dias · Entrega grátis no jogo</span></div></footer>
 <a class="wa dc" id="dcBtn" target="_blank" rel="noopener" aria-label="Entrar no Discord" hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.028C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.946 2.418-2.157 2.418z"/></svg><span>Discord</span></a>
-<a class="wa" id="waSupport" target="_blank" rel="noopener" aria-label="Suporte no WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg><span data-en="Support">Suporte</span></a>
-<div class="mobbar"><span id="mobTotal">0 itens · R$ 0,00</span><button id="mobGo" data-en="View cart">Ver carrinho</button></div>
-<dialog id="tixDlg" class="tixdlg"><div class="dlg"><h2 data-en="My tickets">Meus tickets</h2><p class="why" style="text-align:left" data-en="Every purchase gives you 1 free spin ticket for the wheel of the type of item you bought.">Cada compra dá 1 ticket de giro grátis na roleta do tipo de item que você comprou.</p><div id="tixList"></div><div class="btns"><a class="pay" href="roleta/" style="text-decoration:none" data-en="Go to the wheels">Ir para as roletas</a><button class="ghost" id="tixClose" type="button" data-en="Close">Fechar</button></div><p class="why" data-en="Tickets are saved on this phone." style="font-size:12px">Os tickets ficam salvos neste celular.</p></div></dialog>
+<a class="wa" id="waSupport" target="_blank" rel="noopener" aria-label="Suporte no WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg><span data-en="Support" data-es="Soporte">Suporte</span></a>
+<div class="mobbar"><span id="mobTotal">0 itens · R$ 0,00</span><button id="mobGo" data-en="View cart" data-es="Ver carrito">Ver carrinho</button></div>
+<dialog id="tixDlg" class="tixdlg"><div class="dlg"><h2 data-en="My tickets" data-es="Mis tickets">Meus tickets</h2><p class="why" style="text-align:left" data-en="Every purchase gives you 1 free spin ticket for the wheel of the type of item you bought." data-es="Cada compra te da 1 ticket de giro gratis en la ruleta del tipo de ítem que compraste.">Cada compra dá 1 ticket de giro grátis na roleta do tipo de item que você comprou.</p><div id="tixList"></div><div class="btns"><a class="pay" href="roleta/" style="text-decoration:none" data-en="Go to the wheels" data-es="Ir a las ruletas">Ir para as roletas</a><button class="ghost" id="tixClose" type="button" data-en="Close" data-es="Cerrar">Fechar</button></div><p class="why" data-en="Tickets are saved on this phone." data-es="Los tickets se guardan en este celular." style="font-size:12px">Os tickets ficam salvos neste celular.</p></div></dialog>
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
 
+<style id="fidelidade">
+.fidel{padding-block:28px 0}
+.fbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 28px;background:linear-gradient(120deg,#0a1a0d,#0b1115 60%);border:1px solid #1e4d24;border-radius:16px;padding:22px clamp(18px,3vw,32px)}
+.ftxt{flex:1 1 320px}.ftxt small{color:var(--neon);font:800 12px Inter,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+.ftxt h2{font-size:clamp(28px,4vw,44px)!important;line-height:.95!important;margin:8px 0}.ftxt h2 em{font-style:normal;color:var(--neon)}
+.ftxt p{margin:0;color:var(--soft)}
+.fstamps{display:flex;gap:10px;flex-wrap:wrap}
+.fstamps .st{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:2px dashed #2f4a36;color:#5d7464;font:800 18px Archivo,sans-serif}
+.fstamps .st.on{border:2px solid var(--neon);background:var(--neon);color:#071300}
+.fstamps .st.gift{border:2px solid var(--neon);color:var(--neon);border-radius:14px}
+.fstamps .st.gift.next{box-shadow:0 0 18px rgba(110,240,60,.5)}
+.fidline{margin:8px 0 0;color:var(--soft)}.fidline b{color:var(--neon)}
+.fidchip{border-color:var(--neon)!important}
+@media(max-width:640px){.fstamps{gap:8px;width:100%;justify-content:space-between}.fstamps .st{width:48px;height:48px}}
+</style>
 <style id="icones-loud">
+.nblogo{flex:none;display:block;width:58px}.nblogo img{width:100%;height:auto;display:block;box-shadow:none!important;border-radius:0!important;filter:drop-shadow(0 0 6px rgba(110,240,60,.35))}
+@media(max-width:640px){.nblogo{width:50px;order:0}}
+
 header h1{font-family:Tektur,Archivo,sans-serif!important;font-stretch:100%!important;font-weight:700!important;letter-spacing:.07em!important;color:#6ef03c!important;font-size:clamp(17px,2.1vw,26px)!important}
 header .t{flex:none}
 .topnav{margin-left:auto}
@@ -656,44 +678,47 @@ html,body{overflow-x:clip}
 .cathead .ct{font-size:24px!important}
 header .t p{letter-spacing:.25em}
 }
+@media(min-width:641px){.hero video.hfree{width:min(46%,620px)!important;object-position:50% 62%!important;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%)!important;mask-image:linear-gradient(90deg,transparent 0,#000 18%)!important}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
 {
 // CONFIGURAÇÃO DA LOJA: chave Pix (CPF só números, e-mail, +55 celular ou chave aleatória) e WhatsApp do dono (55 + DDD + número)
-const PIX = {key:'genifersantos2016@gmail.com', name:'NACAO BRASILEIRA', city:'FORTALEZA'};
-const OWNER_WA = '558585479468';
-const DISCORD_URL = 'https://discord.gg/n9CgZv8Xg'; // link de convite do Discord (vazio = botão escondido)
+const PIX = {key:'genifersantos2016@gmail.com', name:'GENIFER SANTOS DE BRITO', city:'CAUCAIA'};
+const OWNER_WA = '5585985479468';
+const DISCORD_URL = 'https://discord.gg/yvUef7Tj7'; // link de convite do Discord (vazio = botão escondido)
 // Servidores (nome exatamente como aparece no jogo)
 const SERVERS = ['Nação Brasileira ARK 2.0'];
 // Endereço do App da Web da planilha de agenda (Apps Script). Vazio = agenda só neste navegador (modo teste)
 const AGENDA_URL = '';
 // Horários de atendimento, de 30 em 30 minutos. Madrugada = noite do dia escolhido para o dia seguinte
-const MANHA = ['06:00','07:00','08:00','09:00','10:00','11:00'];
-const TARDE = ['12:00','13:00','14:00','15:00','16:00','17:00'];
-const NOITE = ['18:00','19:00','20:00','21:00','22:00'];
-const MADRUGADA = ['23:00','00:00','01:00','02:00'];
-const MAD = 'Madrugada (vai até 2h do dia seguinte)';
+const MANHA = ['06:00','06:30','07:00','07:30','08:00','08:30','09:00','09:30','10:00','10:30','11:00','11:30'];
+const TARDE = ['12:00','12:30','13:00','13:30','14:00','14:30','15:00','15:30','16:00','16:30','17:00','17:30'];
+const NOITE = ['18:00','18:30','19:00','19:30','20:00','20:30','21:00','21:30','22:00','22:30','23:00','23:30'];
+const MADRUGADA = ['00:00','00:30','01:00','01:30','02:00','02:30','03:00','03:30','04:00','04:30','05:00','05:30'];
+const MAD = 'Madrugada (da 0h às 5h30 do dia seguinte)';
 const HOURS = {'Manhã':MANHA,'Tarde':TARDE,'Noite':NOITE,[MAD]:MADRUGADA};          // segunda a sexta
 const HOURS_FDS = HOURS;                     // sábado e domingo (sem tarde)
 const hoursFor = dk => {const w=new Date(dk+'T12:00').getDay();return (w===0||w===6)?HOURS_FDS:HOURS};
 const OPEN = [0,1,2,3,4,5,6]; // todos os dias
 // Catálogo copiado da loja OlaClick
-const DATA = {"cats": ["Kit Iniciante", "Dinossauros OP", "Materiais", "Âmbar", "Skins", "Artefatos", "VIP"], "items": [{"id": "n0", "c": 0, "n": "Kit Iniciante", "d": "Ferramentas, armadura básica, comida e recursos para começar.", "p": 5.0, "i": "nb/p81"}, {"id": "n1", "c": 0, "n": "Kit Sobrevivente", "d": "Kit iniciante + armas, kibble e um dino de transporte.", "p": 15.0, "i": "nb/p64"}, {"id": "n2", "c": 1, "n": "Casal de Raptor", "d": "Rápidos e fortes, ótimos para começar.", "p": 10.0, "i": "nb/p17"}, {"id": "n3", "c": 1, "n": "Casal de Carno", "d": "Bom dano para defender a base.", "p": 15.0, "i": "nb/p31"}, {"id": "n4", "c": 1, "n": "Casal de Rex", "d": "Stats máximos. O rei da ilha.", "p": 25.0, "i": "nb/p29"}, {"id": "n5", "c": 1, "n": "Casal de Spino", "d": "Dano alto em terra e na água.", "p": 25.0, "i": "nb/p28"}, {"id": "n6", "c": 1, "n": "Casal de Griffin", "d": "Voador rápido e resistente.", "p": 30.0, "i": "nb/p47"}, {"id": "n7", "c": 1, "n": "Casal de Quetzal", "d": "Transporte pesado pelo ar.", "p": 20.0, "i": "nb/p48"}, {"id": "n8", "c": 1, "n": "Quetzal 80k de peso", "d": "Quetzal com 80 mil de peso e imprint.", "p": 40.0, "i": "nb/p84"}, {"id": "n9", "c": 1, "n": "Casal de Tusoteuthis", "d": "Domine o mar.", "p": 35.0, "i": "nb/p57"}, {"id": "n10", "c": 1, "n": "Casal de Mosassauro", "d": "O predador dos oceanos.", "p": 35.0, "i": "nb/p59"}, {"id": "n11", "c": 1, "n": "Megapithecus montável", "d": "Boss montável na sua base.", "p": 50.0, "i": "nb/p91"}, {"id": "n12", "c": 2, "n": "10K de Metal", "d": "", "p": 8.0, "i": "nb/p79"}, {"id": "n13", "c": 2, "n": "10K de Cimento", "d": "", "p": 8.0, "i": "nb/p80"}, {"id": "n14", "c": 2, "n": "10K de Polímero", "d": "", "p": 10.0, "i": "nb/p78"}, {"id": "n15", "c": 2, "n": "5K de Pérola Negra", "d": "", "p": 10.0, "i": "nb/p77"}, {"id": "n16", "c": 2, "n": "Cofre full de recursos básicos", "d": "Madeira, pedra, palha, fibra e mais.", "p": 15.0, "i": "nb/p81"}, {"id": "n17", "c": 2, "n": "100K de Elemento", "d": "", "p": 20.0, "i": "nb/p66"}, {"id": "n18", "c": 3, "n": "10K de Âmbar", "d": "", "p": 10.0, "i": "nb/p1"}, {"id": "n19", "c": 3, "n": "50K de Âmbar + skins", "d": "", "p": 20.0, "i": "nb/p2"}, {"id": "n20", "c": 3, "n": "100K de Âmbar + skins", "d": "", "p": 30.0, "i": "nb/p3"}, {"id": "n21", "c": 3, "n": "1 milhão de Âmbar + skins", "d": "Pacote máximo com todas as skins.", "p": 50.0, "i": "nb/p4"}, {"id": "n22", "c": 4, "n": "Traje de Esqueleto", "d": "", "p": 15.0, "i": "nb/p86"}, {"id": "n23", "c": 4, "n": "Casal de Rena do Papai Noel", "d": "Skin especial de Natal.", "p": 12.0, "i": "nb/p87"}, {"id": "n24", "c": 4, "n": "Tocha Neon Lendária", "d": "", "p": 10.0, "i": "nb/p102"}, {"id": "n25", "c": 5, "n": "Todos os artefatos (10x)", "d": "", "p": 20.0, "i": "nb/p61"}, {"id": "n26", "c": 5, "n": "Cofre full de chaves de masmorra", "d": "", "p": 15.0, "i": "nb/p62"}, {"id": "n27", "c": 5, "n": "Troféus de masmorra", "d": "", "p": 25.0, "i": "nb/p63"}, {"id": "n28", "c": 6, "n": "VIP Bronze", "d": "30 dias: kit semanal, tag VIP no Discord e prioridade na entrega.", "p": 15.0, "i": "nb/vip1"}, {"id": "n29", "c": 6, "n": "VIP Prata", "d": "30 dias: tudo do Bronze + 10% de desconto na loja.", "p": 25.0, "i": "nb/vip2"}, {"id": "n30", "c": 6, "n": "VIP Ouro", "d": "30 dias: tudo do Prata + 1 dino OP por mês e 20% de desconto.", "p": 40.0, "i": "nb/vip3"}]};
+const DATA = {"cats": ["Kit Iniciante", "Dinossauros OP", "Materiais", "Âmbar", "Skins", "Artefatos", "VIP"], "items": [{"id": "n0", "c": 1, "n": "Gigantossauro Full OP", "d": "Dino OP · stats confirmados antes da entrega.", "p": 15.0, "i": "nb/d-giga"}, {"id": "n1", "c": 1, "n": "Carno OP", "d": "Disponibilidade confirmada pela equipe.", "p": 4.0, "i": "nb/d-carno"}, {"id": "n2", "c": 1, "n": "Raptor OP", "d": "Pronto para seu servidor.", "p": 5.0, "i": "nb/d-raptor"}, {"id": "n3", "c": 1, "n": "Spino OP", "d": "Stats confirmados antes da entrega.", "p": 7.0, "i": "nb/d-spino"}, {"id": "n4", "c": 1, "n": "Argentavis OP", "d": "Pronto para sua tribo.", "p": 7.0, "i": "nb/d-argentavis"}, {"id": "n5", "c": 1, "n": "Pterodonte OP", "d": "Disponibilidade confirmada.", "p": 3.0, "i": "nb/d-pterodonte"}, {"id": "n6", "c": 1, "n": "Quetzal OP", "d": "Stats confirmados antes da entrega.", "p": 10.0, "i": "nb/d-quetzal"}, {"id": "n7", "c": 1, "n": "Griffo OP", "d": "Pronto para dominar os céus.", "p": 15.0, "i": "nb/d-griffo"}, {"id": "n8", "c": 1, "n": "Tapejara OP", "d": "Pronto para exploração e combate.", "p": 7.0, "i": "nb/d-tapejara"}, {"id": "n9", "c": 1, "n": "Paracetario OP", "d": "Disponibilidade conforme estoque.", "p": 5.0, "i": "nb/d-paracetario"}, {"id": "n10", "c": 1, "n": "Megatherium OP", "d": "Stats confirmados antes da entrega.", "p": 6.0, "i": "nb/d-megatherium"}, {"id": "n11", "c": 1, "n": "Brontossauro OP", "d": "Grande porte e pronto para a tribo.", "p": 8.0, "i": "nb/d-brontossauro"}, {"id": "n12", "c": 1, "n": "Parassauro OP", "d": "Pronto para seu servidor.", "p": 3.0, "i": "nb/d-parassauro"}, {"id": "n13", "c": 1, "n": "Arthropleura", "d": "Disponibilidade confirmada.", "p": 6.0, "i": "nb/d-arthropleura"}, {"id": "n14", "c": 1, "n": "Mamute", "d": "Pronto para transporte e recursos.", "p": 5.0, "i": "nb/d-mamute"}, {"id": "n15", "c": 1, "n": "Rinoceronte", "d": "Pronto para combate.", "p": 5.0, "i": "nb/d-rinoceronte"}, {"id": "n16", "c": 1, "n": "Dente de Sabre", "d": "Pronto para exploração.", "p": 5.0, "i": "nb/d-dente-de-sabre"}, {"id": "n17", "c": 1, "n": "Lobo OP", "d": "Pronto para sua matilha.", "p": 5.0, "i": "nb/d-lobo"}, {"id": "n18", "c": 1, "n": "Alossauro", "d": "Pronto para seu servidor.", "p": 5.0, "i": "nb/d-alossauro"}, {"id": "n19", "c": 2, "n": "1K de Elementos", "d": "1.000 unidades de Elemento.", "p": 5.0, "i": "nb/p66"}, {"id": "n20", "c": 2, "n": "Tek Replicador", "d": "Tek Replicador para sua estrutura.", "p": 2.0, "i": "nb/p70"}, {"id": "n21", "c": 2, "n": "Tek Gerador", "d": "Gerador Tek para sua base.", "p": 3.0, "i": "nb/p68"}, {"id": "n22", "c": 2, "n": "Torretas", "d": "Torretas por unidade.", "p": 0.5, "i": "nb/torreta"}, {"id": "n23", "c": 2, "n": "Armadura de Metal", "d": "Armadura completa de metal.", "p": 3.0, "i": "nb/armadura"}, {"id": "n24", "c": 2, "n": "Cofre com todos os recursos", "d": "Cofre abastecido com todos os recursos disponíveis.", "p": 10.0, "i": "nb/p81"}, {"id": "n25", "c": 2, "n": "Flechas de Metal • 10 unidades", "d": "Pacote com 10 flechas de metal.", "p": 1.0, "i": "nb/flechas"}, {"id": "n26", "c": 2, "n": "Arco Composto", "d": "Arco composto pronto para uso.", "p": 2.0, "i": "nb/arco"}, {"id": "n27", "c": 2, "n": "Machado Ascendente • 5 unidades", "d": "Pacote com 5 machados ascendentes.", "p": 2.0, "i": "nb/machado"}, {"id": "n28", "c": 2, "n": "Picareta Ascendente • 5 unidades", "d": "Pacote com 5 picaretas ascendentes.", "p": 2.0, "i": "nb/picareta"}, {"id": "n29", "c": 3, "n": "10K de Âmbar", "d": "10.000 unidades de Âmbar.", "p": 5.0, "i": "nb/p1"}, {"id": "n30", "c": 3, "n": "40K de Âmbar", "d": "40.000 unidades de Âmbar.", "p": 20.0, "i": "nb/p2"}, {"id": "n31", "c": 3, "n": "80K de Âmbar", "d": "80.000 unidades de Âmbar.", "p": 25.0, "i": "nb/p3"}, {"id": "n32", "c": 3, "n": "Âmbar Infinito", "d": "Pacote especial de Âmbar.", "p": 50.0, "i": "nb/p5"}, {"id": "n33", "c": 4, "n": "Todas as Skins • Chapéus + Esqueleto", "d": "Todas as skins, incluindo chapéus e skins de esqueleto.", "p": 29.99, "i": "nb/p86"}, {"id": "n34", "c": 5, "n": "Artefatos • 2 unidades", "d": "2 artefatos por R$ 1,00.", "p": 1.0, "i": "nb/p61"}, {"id": "n35", "c": 6, "n": "VIP Bronze — 30 dias", "d": "Kit Bronze: 1 Raptor OP, 1 Carno OP, 1 Argentavis OP, 5.000 Âmbar, 100 Elementos e 1 skin exclusiva. Vantagens: tag VIP Bronze no Discord, 1 recompensa bônus mensal, prioridade no atendimento e participação em eventos e ações VIP.", "p": 14.7, "i": "nb/vip1"}, {"id": "n36", "c": 6, "n": "VIP Prata — 30 dias", "d": "Kit Prata (tudo do Bronze +): 1 Spino OP, 1 Quetzal OP, 1 Megatherium OP, 10.000 Âmbar, 500 Elementos e 1 bônus de recursos. Vantagens: tag VIP Prata, 2 recompensas bônus mensais, prioridade de atendimento elevada e eventos e sorteios VIP.", "p": 29.4, "i": "nb/vip2"}, {"id": "n37", "c": 6, "n": "VIP Ouro — 30 dias", "d": "Kit Ouro (tudo do Prata +): 1 Gigantossauro Full OP, 1 Griffo OP, 1 Rex/Alossauro OP, 30.000 Âmbar, 1.000 Elementos e 1 bônus especial de recursos. Vantagens: tag VIP Ouro, 3 recompensas bônus mensais, atendimento prioritário, acesso antecipado a eventos/atividades quando disponível e bônus especiais em eventos/campanhas.", "p": 44.1, "i": "nb/vip3"}, {"id": "n38", "c": 6, "n": "VIP Diamante — 30 dias", "d": "Kit Diamante (tudo do Ouro +): 2 Gigantossauros OP, 1 Griffo OP, 1 Quetzal OP, 50.000 Âmbar, 2.000 Elementos e pacote especial de recursos. Vantagens: tag VIP Diamante, 4 recompensas bônus mensais, atendimento VIP prioritário, ações e eventos exclusivos e recompensa extra em campanhas VIP selecionadas.", "p": 58.8, "i": "nb/vip4"}, {"id": "n39", "c": 6, "n": "VIP Supremo — 30 dias", "d": "Kit Supremo (tudo do Diamante +): 3 Gigantossauros OP, 2 Griffos OP, 2 Quetzais OP, 500.000 Âmbar, 5.000 Elementos e pacote supremo de recursos. Vantagens: tag VIP Supremo, 5 recompensas bônus mensais, atendimento VIP de máxima prioridade, eventos e ações especiais da administração, recompensas exclusivas em campanhas VIP e bônus adicional mensal definido pela administração.", "p": 73.5, "i": "nb/vip5"}]};
 const CATS = DATA.cats, P = DATA.items;
 // Tradução para inglês (nome, descrição, uso e biografia de cada item)
 const EN_ITEMS = {};
+const CATS_ES = ["Kit inicial", "Dinos OP", "Materiales", "Ámbar", "Skins", "Artefactos", "VIP"];
+const DOW_ES = ['dom','lun','mar','mié','jue','vie','sáb'];
 const CATS_EN = ["Starter kit", "OP dinos", "Materials", "Amber", "Skins", "Artifacts", "VIP"];
 // Itens da faixa Melhores ofertas (troque os códigos para mudar)
-const DEALS = ["n4", "n11", "n21", "n30", "n6", "n1", "n25", "n8"];
+const DEALS = ["n0", "n7", "n32", "n37", "n6", "n24", "n33", "n3"];
 // Banner de destaques (slides que passam sozinhos)
-const HERO = [{"tag": "Os melhores dinos do ARK 2.0", "t": "Domine a", "em": "ilha.", "d": "Dinos OP, materiais, Âmbar, skins, artefatos e VIPs. Tudo organizado para você comprar rápido e falar direto com a equipe.", "img": ["nb/p29"], "btn": "Escolha seu dino ›", "cat": 1, "g": ["#05090d", "#05090d"]}, {"tag": "3 ROLETAS", "t": "Gire a roleta", "em": "desde R$ 2,99", "d": "Recursos R$ 2,99, Âmbar R$ 4,99 e Dinos R$ 9,99. Cada compra dá um giro grátis.", "img": ["nb/p29", "nb/p47", "nb/p59"], "btn": "Girar agora", "href": "roleta/", "g": ["#15803d", "#05090d"]}, {"tag": "PARA COMEÇAR", "t": "Kit", "em": "Iniciante", "d": "Um kit essencial para começar sua jornada na ilha.", "img": ["nb/p81"], "btn": "Ver kits", "cat": 0, "g": ["#a16207", "#05090d"]}, {"tag": "BENEFÍCIOS EXCLUSIVOS", "t": "Suba de", "em": "status", "d": "Planos VIP da comunidade Nação Brasileira.", "img": ["nb/vip3"], "btn": "Ver planos VIP", "cat": 6, "g": ["#1e40af", "#05090d"]}];
+const HERO = [{"tag": "Os melhores dinos do ARK 2.0", "t": "Domine a", "em": "ilha.", "d": "Dinos OP, materiais, Âmbar, skins, artefatos e VIPs. Tudo organizado para você comprar rápido e falar direto com a equipe.", "img": ["nb/p29"], "btn": "Escolha seu dino ›", "cat": 1, "g": ["#05090d", "#05090d"], "en": {"tag": "The best dinos in ARK 2.0", "t": "Rule the", "em": "island.", "d": "OP dinos, materials, Amber, skins, artifacts and VIPs. All organized so you can buy fast and talk straight to the team.", "btn": "Choose your dino ›"}, "es": {"tag": "Los mejores dinos de ARK 2.0", "t": "Domina la", "em": "isla.", "d": "Dinos OP, materiales, Ámbar, skins, artefactos y VIPs. Todo organizado para que compres rápido y hables directo con el equipo.", "btn": "Elige tu dino ›"}}, {"tag": "3 ROLETAS", "t": "Gire a roleta", "em": "desde R$ 2,99", "d": "Recursos R$ 2,99, Âmbar R$ 4,99 e Dinos R$ 4,99. Cada compra dá um giro grátis.", "img": ["nb/roleta-nb"], "btn": "Girar agora", "href": "roleta/", "g": ["#15803d", "#05090d"], "vid": "nb/roleta-nb.mp4", "free": 1, "en": {"tag": "3 WHEELS", "t": "Spin the wheel", "em": "from R$ 2.99", "d": "Resources R$ 2.99, Amber R$ 4.99 and Dinos R$ 4.99. Every purchase gives a free spin.", "btn": "Spin now"}, "es": {"tag": "3 RULETAS", "t": "Gira la ruleta", "em": "desde R$ 2,99", "d": "Recursos R$ 2,99, Ámbar R$ 4,99 y Dinos R$ 4,99. Cada compra da un giro gratis.", "btn": "Girar ahora"}}, {"tag": "💎 ÂMBAR", "t": "Âmbar", "em": "infinito", "d": "Pacotes de 10K, 40K, 80K e Âmbar infinito direto na sua conta.", "img": ["nb/p5"], "btn": "Ver Âmbar", "cat": 3, "g": ["#a16207", "#05090d"], "en": {"tag": "💎 AMBER", "t": "Infinite", "em": "amber", "d": "10K, 40K, 80K and infinite Amber packs straight to your account.", "btn": "See Amber"}, "es": {"tag": "💎 ÁMBAR", "t": "Ámbar", "em": "infinito", "d": "Paquetes de 10K, 40K, 80K y Ámbar infinito directo a tu cuenta.", "btn": "Ver Ámbar"}}, {"tag": "BENEFÍCIOS EXCLUSIVOS", "t": "Suba de", "em": "status", "d": "Planos VIP da comunidade Nação Brasileira.", "img": ["nb/vip3"], "btn": "Ver planos VIP", "cat": 6, "g": ["#1e40af", "#05090d"], "en": {"tag": "EXCLUSIVE PERKS", "t": "Level up your", "em": "status", "d": "VIP plans of the Nação Brasileira community.", "btn": "See VIP plans"}, "es": {"tag": "BENEFICIOS EXCLUSIVOS", "t": "Sube de", "em": "nivel", "d": "Planes VIP de la comunidad Nação Brasileira.", "btn": "Ver planes VIP"}}];
 // Raridade pelo preço: quanto mais caro, mais raro
 const RARITY = [
-  {min:29.99,cls:'r-myth',label:'★ MÍTICO',hint:'Topo absoluto da loja. O melhor que existe.',en:['★ MYTHIC','The very top of the store. The best there is.']},
-  {min:14.99,cls:'r-leg',label:'★ LENDÁRIO',hint:'Nível lendário: o pacote mais completo.',en:['★ LEGENDARY','Legendary level: the most complete pack.']},
-  {min:9.99,cls:'r-epic',label:'◆ ÉPICO',hint:'Escolha premium, acima da média.',en:['◆ EPIC','Premium pick, above average.']},
-  {min:7.99,cls:'r-rare',label:'RARO',hint:'',en:['RARE','']}
+  {min:29.99,cls:'r-myth',label:'★ MÍTICO',hint:'Topo absoluto da loja. O melhor que existe.',en:['★ MYTHIC','The very top of the store. The best there is.'],es:['★ MÍTICO','Lo más alto de la tienda. Lo mejor que existe.']},
+  {min:14.99,cls:'r-leg',label:'★ LENDÁRIO',hint:'Nível lendário: o pacote mais completo.',en:['★ LEGENDARY','Legendary level: the most complete pack.'],es:['★ LEGENDARIO','Nivel legendario: el paquete más completo.']},
+  {min:9.99,cls:'r-epic',label:'◆ ÉPICO',hint:'Escolha premium, acima da média.',en:['◆ EPIC','Premium pick, above average.'],es:['◆ ÉPICO','Elección premium, por encima del promedio.']},
+  {min:7.99,cls:'r-rare',label:'RARO',hint:'',en:['RARE',''],es:['RARO','']}
 ];
 // Raridade definida pelo dono (vale mais que o preço). null = normal, sem selo
 const RAR_FIX = {};
@@ -702,34 +727,35 @@ const TAGS = ["Kit Iniciante", "Dinossauros OP", "Materiais", "Âmbar", "Skins",
 const TAGS_EN = ["Starter kit", "OP dinos", "Materials", "Amber", "Skins", "Artifacts", "VIP"];
 
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const brl = v => v.toLocaleString(LOC(),{style:'currency',currency:'BRL'});
+const brl = v => v.toLocaleString(LANG==='en'?'en-US':'pt-BR',{style:'currency',currency:'BRL'});
 const DOW = ['dom','seg','ter','qua','qui','sex','sáb'], DOW_EN = ['sun','mon','tue','wed','thu','fri','sat'];
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 // Tickets da roleta: cada compra dá 1 giro grátis (guardado neste celular)
 // Tickets da roleta: 3 tipos. Cada compra dá 1 ticket de cada tipo de item comprado (código = nº do pedido + -A/-R/-D)
 const TIX_TYPES=[
- {k:'amber',s:'A',ic:`<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21L8 9l4-6 4 6z"/></svg>`,n:'Âmbar',en:'Amber',cats:[3]},
- {k:'recursos',s:'R',ic:`<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>`,n:'Recursos',en:'Resources',cats:[0,2,4,5,6]},
- {k:'dinos',s:'D',ic:`<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l2-5M10 20l1-4M6 15c-2-1-3-3-2-5 2-1 4 0 6 1 2 1 4 1 5-1l1-3c.5-1.5 2-2 3.5-1.5L21 6l-2 1v2c0 3-2 5-5 6l-3 1H8z"/><path d="M14 20l1-4M18 9h.01"/></svg>`,n:'Dinos',en:'Dinos',cats:[1]}];
+ {k:'amber',s:'A',ic:`<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21L8 9l4-6 4 6z"/></svg>`,n:'Âmbar',en:'Amber',es:'Ámbar',cats:[3]},
+ {k:'recursos',s:'R',ic:`<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>`,n:'Recursos',en:'Resources',es:'Recursos',cats:[0,2,4,5,6]},
+ {k:'dinos',s:'D',ic:`<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l2-5M10 20l1-4M6 15c-2-1-3-3-2-5 2-1 4 0 6 1 2 1 4 1 5-1l1-3c.5-1.5 2-2 3.5-1.5L21 6l-2 1v2c0 3-2 5-5 6l-3 1H8z"/><path d="M14 20l1-4M18 9h.01"/></svg>`,n:'Dinos',en:'Dinos',es:'Dinos',cats:[1]}];
 const tixLeft=()=>{const used=store.get('roleta_vouchers',[]);return store.get('roleta_tickets',[]).filter(x=>!used.includes(x))};
 const tixOf=(t,list)=>list.filter(x=>x.endsWith('-'+t.s));
 function renderTix(){const all=tixLeft();const a=$('tixBtn');if(!a)return;a.href='#';
   const n=TIX_TYPES.map(t=>tixOf(t,all).length),old=all.filter(x=>!/-[ARD]$/.test(x)).length,tot=n.reduce((x,y)=>x+y,0)+old;
-  a.innerHTML=tot?`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg> <b>${tot}</b> ${tot>1?L('tickets','tickets'):L('ticket','ticket')}`:`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg> ${L('Meus tickets','My tickets')}`;
-  if($('tixList'))$('tixList').innerHTML=TIX_TYPES.map((t,i)=>{const c=tixOf(t,all);return `<div class="trow"><span class="ti">${t.ic}</span><span class="tn"><b>${L('Ticket','Ticket')} ${L(t.n,t.en)}</b><small>${L('Ganha comprando','Earned by buying')} ${t.cats.map(c=>esc(catName(c))).join(', ')}</small></span><span class="tc ${c.length?'on':''}">${c.length}</span>${c.length?`<a class="tg" href="roleta/?r=${t.k}#voucher-${c[0]}">${L('Girar','Spin')}</a>`:`<a class="tg off" href="roleta/?r=${t.k}">${L('Ver','View')}</a>`}</div>`}).join('')+(old?`<div class="trow"><span class="ti">🎰</span><span class="tn"><b>${L('Ticket antigo','Old ticket')}</b><small>${L('Vale em qualquer roleta','Works on any wheel')}</small></span><span class="tc on">${old}</span><a class="tg" href="roleta/#voucher-${all.find(x=>!/-[ARD]$/.test(x))}">${L('Girar','Spin')}</a></div>`:'');
+  a.innerHTML=tot?`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg> <b>${tot}</b> ${tot>1?L('tickets','tickets','tickets'):L('ticket','ticket','ticket')}`:`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg> ${L('Meus tickets','My tickets','Mis tickets')}`;
+  if($('tixList'))$('tixList').innerHTML=TIX_TYPES.map((t,i)=>{const c=tixOf(t,all);return `<div class="trow"><span class="ti">${t.ic}</span><span class="tn"><b>${L('Ticket','Ticket','Ticket')} ${L(t.n,t.en,t.es)}</b><small>${L('Ganha comprando','Earned by buying','Ganado al comprar')} ${t.cats.map(c=>esc(catName(c))).join(', ')}</small></span><span class="tc ${c.length?'on':''}">${c.length}</span>${c.length?`<a class="tg" href="roleta/?r=${t.k}#voucher-${c[0]}">${L('Girar','Spin','Girar')}</a>`:`<a class="tg off" href="roleta/?r=${t.k}">${L('Ver','View','Ver')}</a>`}</div>`}).join('')+(old?`<div class="trow"><span class="ti">🎰</span><span class="tn"><b>${L('Ticket antigo','Old ticket','Ticket antiguo')}</b><small>${L('Vale em qualquer roleta','Works on any wheel','Vale en cualquier ruleta')}</small></span><span class="tc on">${old}</span><a class="tg" href="roleta/#voucher-${all.find(x=>!/-[ARD]$/.test(x))}">${L('Girar','Spin','Girar')}</a></div>`:'');
 }
 function openTix(){renderTix();$('tixDlg').showModal()}
 // Idioma: 'pt' (padrão) ou 'en'. Também aceita ?lang=en no link
 let LANG = 'pt';
-const L = (pt,en) => LANG==='en'?en:pt;
-const LOC = () => LANG==='en'?'en-US':'pt-BR';
+const L = (pt,en,es) => LANG==='en'?en:LANG==='es'?(es??en):pt;
+const LOC = () => LANG==='en'?'en-US':LANG==='es'?'es-ES':'pt-BR';
 const tx = (p,k) => (LANG==='en'&&EN_ITEMS[p.id]&&EN_ITEMS[p.id][k])||p[k];
 // Faixa de cada categoria: [cor, ícone, explicação PT, explicação EN]
-const CAT_INFO = [["#facc15", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5\"/></svg>", "Kits essenciais para começar sua jornada na ilha.", "Kits essenciais para começar sua jornada na ilha."], ["#22c55e", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l2-5M10 20l1-4M6 15c-2-1-3-3-2-5 2-1 4 0 6 1 2 1 4 1 5-1l1-3c.5-1.5 2-2 3.5-1.5L21 6l-2 1v2c0 3-2 5-5 6l-3 1H8z\"/><path d=\"M14 20l1-4M18 9h.01\"/></svg>", "Dinos OP com stats máximos. Entrega instantânea.", "Dinos OP com stats máximos. Entrega instantânea."], ["#94a3b8", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8l-9-5-9 5v8l9 5 9-5z\"/><path d=\"M3 8l9 5 9-5M12 13v8\"/></svg>", "Materiais para construir sua base sem perder tempo farmando.", "Materiais para construir sua base sem perder tempo farmando."], ["#f59e0b", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12l4 6-10 12L2 9z\"/><path d=\"M2 9h20M12 21L8 9l4-6 4 6z\"/></svg>", "Âmbar direto na sua conta.", "Âmbar direto na sua conta."], ["#a855f7", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.4 6.6L16 3a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.3 1.3l1.5 2.6a1 1 0 0 0 1.2.4L8 10v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V10l2 .9a1 1 0 0 0 1.2-.4l1.5-2.6a1 1 0 0 0-.3-1.3z\"/></svg>", "Skins e trajes para deixar seu personagem com estilo.", "Skins e trajes para deixar seu personagem com estilo."], ["#f97316", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M10.7 12.3L21 2M16 7l3 3M18 5l2 2\"/></svg>", "Artefatos das cavernas e itens de masmorra.", "Artefatos das cavernas e itens de masmorra."], ["#3b82f6", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7l4 5 5-7 5 7 4-5-2 12H5z\"/><path d=\"M5 19h14\"/></svg>", "Planos VIP da comunidade Nação Brasileira.", "Planos VIP da comunidade Nação Brasileira."]];
-const catName = i => LANG==='en'?CATS_EN[i]:CATS[i];
-const rl = r => LANG==='en'&&r.en?{label:r.en[0],hint:r.en[1]}:r;
-const ORD = n => LANG==='en'?n+(['th','st','nd','rd'][n]||'th'):n+'º';
-const PER_EN = {'Manhã':'Morning','Tarde':'Afternoon'};
+const CAT_INFO = [["#facc15", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"4\" rx=\"1\"/><path d=\"M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5\"/></svg>", "Kits essenciais para começar sua jornada na ilha.", "Essential kits to start your journey on the island.", "Kits esenciales para empezar tu aventura en la isla."], ["#22c55e", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 20l2-5M10 20l1-4M6 15c-2-1-3-3-2-5 2-1 4 0 6 1 2 1 4 1 5-1l1-3c.5-1.5 2-2 3.5-1.5L21 6l-2 1v2c0 3-2 5-5 6l-3 1H8z\"/><path d=\"M14 20l1-4M18 9h.01\"/></svg>", "Dinos OP com stats máximos. Entrega instantânea.", "OP dinos with max stats. Instant delivery.", "Dinos OP con stats al máximo. Entrega inmediata."], ["#94a3b8", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8l-9-5-9 5v8l9 5 9-5z\"/><path d=\"M3 8l9 5 9-5M12 13v8\"/></svg>", "Materiais para construir sua base sem perder tempo farmando.", "Materials to build your base without wasting time farming.", "Materiales para construir tu base sin perder tiempo farmeando."], ["#f59e0b", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12l4 6-10 12L2 9z\"/><path d=\"M2 9h20M12 21L8 9l4-6 4 6z\"/></svg>", "Âmbar direto na sua conta.", "Amber straight to your account.", "Ámbar directo a tu cuenta."], ["#a855f7", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.4 6.6L16 3a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.3 1.3l1.5 2.6a1 1 0 0 0 1.2.4L8 10v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V10l2 .9a1 1 0 0 0 1.2-.4l1.5-2.6a1 1 0 0 0-.3-1.3z\"/></svg>", "Skins e trajes para deixar seu personagem com estilo.", "Skins and outfits to give your character style.", "Skins y trajes para darle estilo a tu personaje."], ["#f97316", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M10.7 12.3L21 2M16 7l3 3M18 5l2 2\"/></svg>", "Artefatos das cavernas e itens de masmorra.", "Cave artifacts and dungeon items.", "Artefactos de las cuevas e ítems de mazmorra."], ["#3b82f6", "<svg class=\"ic\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7l4 5 5-7 5 7 4-5-2 12H5z\"/><path d=\"M5 19h14\"/></svg>", "Planos VIP da comunidade Nação Brasileira.", "VIP plans of the Nação Brasileira community.", "Planes VIP de la comunidad Nação Brasileira."]];
+const catName = i => LANG==='en'?CATS_EN[i]:LANG==='es'?CATS_ES[i]:CATS[i];
+const rl = r => LANG==='en'&&r.en?{label:r.en[0],hint:r.en[1]}:LANG==='es'&&r.es?{label:r.es[0],hint:r.es[1]}:r;
+const ORD = n => LANG==='es'?n+'º':LANG==='en'?n+(['th','st','nd','rd'][n]||'th'):n+'º';
+const PER_EN = {'Manhã':'Morning','Tarde':'Afternoon','Noite':'Evening'};
+const PER_ES = {'Manhã':'Mañana','Tarde':'Tarde','Noite':'Noche'};
 const blocked = new Set(store.get('blocked',[]));
 const booked = new Set(store.get('booked',[]));
 const cart = {};
@@ -738,8 +764,9 @@ const DIET={carn:[],herb:[],omni:[]};
 const AMBER=["t0", "t1", "t2", "t3"];
 const SKINS=["t1", "t2", "t3", "t57", "t58", "t59", "t85", "t86"];
 const FGROUPS=[['Raridade',[['r-myth','💎 Mítico'],['r-leg','★ Lendário'],['r-epic','◆ Épico'],['r-rare','Raro'],['r-com','Comum']]]];
-const FGROUPS_EN=FGROUPS;
-const fgroups=()=>LANG==='en'?FGROUPS_EN:FGROUPS;
+const FGROUPS_EN=[['Rarity',[['r-myth','💎 Mythic'],['r-leg','★ Legendary'],['r-epic','◆ Epic'],['r-rare','Rare'],['r-com','Common']]]];
+const FGROUPS_ES=[['Rareza',[['r-myth','💎 Mítico'],['r-leg','★ Legendario'],['r-epic','◆ Épico'],['r-rare','Raro'],['r-com','Común']]]];
+const fgroups=()=>LANG==='en'?FGROUPS_EN:LANG==='es'?FGROUPS_ES:FGROUPS;
 const flabel=k=>Object.fromEntries(fgroups().flatMap(g=>g[1]))[k];
 function fpass(p){
   if(!selF) return true;
@@ -775,16 +802,16 @@ const byId = id => P.find(p=>p.id===id);
 
 let fopen=true,ftab=0;
 function renderCats(){
-  const tabs=[L('Categoria','Category'),...fgroups().map(g=>g[0])];
+  const tabs=[L('Categoria','Category','Categoría'),...fgroups().map(g=>g[0])];
   const act=[];
-  if(selCat!==-1)act.push(['cat',selCat===-2?L('★ Mais raros','★ Rarest'):catName(selCat)]);
+  if(selCat!==-1)act.push(['cat',selCat===-2?L('★ Mais raros','★ Rarest','★ Más raros'):catName(selCat)]);
   if(selF)act.push(['f',flabel(selF)]);
-  $('cats').innerHTML = `<input id="q" type="search" placeholder="${L('Buscar item','Search items')}" value="${esc(q)}"><button type="button" class="fbtn" id="fbtn" aria-expanded="${fopen}" aria-controls="ftabs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>${L('Filtros','Filters')}${act.length?`<b>${act.length}</b>`:''}</button>`+act.map(([t,l])=>`<button type="button" class="chip on" data-clear="${t}">✕ ${esc(l)}</button>`).join('');
+  $('cats').innerHTML = `<input id="q" type="search" placeholder="${L('Buscar item','Search items','Buscar ítem')}" value="${esc(q)}"><button type="button" class="fbtn" id="fbtn" aria-expanded="${fopen}" aria-controls="ftabs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>${L('Filtros','Filters','Filtros')}${act.length?`<b>${act.length}</b>`:''}</button>`+act.map(([t,l])=>`<button type="button" class="chip on" data-clear="${t}">✕ ${esc(l)}</button>`).join('');
   $('q').oninput=e=>{q=e.target.value;renderGrid()};
   $('fbtn').onclick=()=>{fopen=!fopen;renderCats()};
   const ft=$('ftabs');ft.hidden=!fopen;
   const body=ftab===0
-    ? [-1,-2,...CATS.keys()].map(i=>`<button class="chip ${i===-2?'rarechip':''}" data-cat="${i}" aria-pressed="${i===selCat}">${i===-1?L('Todos','All'):i===-2?L('★ Mais raros','★ Rarest'):esc(catName(i))}</button>`).join('')
+    ? [-1,-2,...[...CATS.keys()].filter(i=>P.some(p=>p.c===i))].map(i=>`<button class="chip ${i===-2?'rarechip':''}" data-cat="${i}" aria-pressed="${i===selCat}">${i===-1?L('Todos','All','Todos'):i===-2?L('★ Mais raros','★ Rarest','★ Más raros'):esc(catName(i))}</button>`).join('')
     : fgroups()[ftab-1][1].map(([k,l])=>`<button class="fchip" data-f="${k}" aria-pressed="${k===selF}">${l}</button>`).join('');
   ft.innerHTML=`<div class="ftablist" role="tablist">${tabs.map((t,i)=>`<button type="button" role="tab" class="ftab" data-ftab="${i}" aria-selected="${i===ftab}">${esc(t)}</button>`).join('')}</div><div class="fbody" role="tabpanel">${body}</div>`;
 }
@@ -792,51 +819,51 @@ function card(p){
   const n=cart[p.id]||0;
   const img=p.i?`<img src="img/${p.i}.webp" alt="" loading="lazy">`:'?';
   const r0=rarity(p),rr=r0&&{...r0,...rl(r0)},nm=tx(p,'n'),ds=tx(p,'d'),us=tx(p,'u'),bio=tx(p,'r');
-  const promo=DEALS.includes(p.id);const buy=`<div class="row"><span class="price">${promo?`<s>${brl(Math.ceil(p.p*1.25))}</s>`:''}${brl(p.p)}</span><button class="add ${n?'on':''}" data-add="${p.id}">${n?'✓ '+n+L(' no carrinho',' in cart'):L('Comprar','Buy')}</button></div>`;
-  const front=`<div class="prod face front ${rr?rr.cls:''}"><div class="ph">${img}${promo?`<span class="promo">${L('Promoção','Sale')}</span>`:''}<span class="tag">${esc((LANG==='en'?TAGS_EN:TAGS)[p.c]||'')}</span>${rr?`<span class="rar">${rr.label}</span>`:''}<span class="turn" aria-hidden="true">↻</span></div><div class="in"><h4>${esc(nm)}</h4>${us?`<p class="uso">🎯 ${esc(us)}</p>`:''}${rr&&rr.hint?`<p class="hint">${rr.hint}</p>`:''}<p>${esc(ds)}</p><small class="tip">${L('↻ Toque para ver detalhes','↻ Tap for details')}</small>${buy}</div></div>`;
-  const back=`<div class="prod face back ${rr?rr.cls:''}"><div class="in"><div class="bh">${p.i?`<img src="img/${p.i}.webp" alt="" loading="lazy">`:''}<div><h4>${esc(nm)}</h4>${rr?`<span class="rar2">${rr.label}</span>`:''}</div></div>${(p.c===1)?`<p class="gen">🧬 <span class="gl">${L('Genética 100%: a melhor do jogo','100% genetics: the best in the game')}</span><span class="gs">${L('Melhor genética do jogo','Best genetics in the game')}</span></p>`:''}${us?`<p class="uso">🎯 ${L('Ideal para','Best for')}: ${esc(us)}</p>`:''}<div class="full">${esc(ds)}${bio?`<div class="real"><b>${L('📖 Biografia rápida','📖 Quick bio')}</b>${esc(bio)}</div>`:''}</div><small class="tip">${L('↻ Toque para voltar','↻ Tap to go back')}</small>${buy}</div></div>`;
-  return `<div class="flip" tabindex="0" role="button" aria-label="${esc(nm)}: ${L('toque para ver detalhes','tap for details')}"><div class="inner">${front}${back}</div></div>`;
+  const promo=DEALS.includes(p.id);const buy=`<div class="row"><span class="price">${promo?`<s>${brl(Math.ceil(p.p*1.25))}</s>`:''}${brl(p.p)}</span><button class="add ${n?'on':''}" data-add="${p.id}">${n?'✓ '+n+L(' no carrinho',' in cart',' en el carrito'):L('Comprar','Buy','Comprar')}</button></div>`;
+  const front=`<div class="prod face front ${rr?rr.cls:''}"><div class="ph">${img}${promo?`<span class="promo">${L('Promoção','Sale','Oferta')}</span>`:''}<span class="tag">${esc((LANG==='en'?TAGS_EN:LANG==='es'?CATS_ES:TAGS)[p.c]||'')}</span>${rr?`<span class="rar">${rr.label}</span>`:''}<span class="turn" aria-hidden="true">↻</span></div><div class="in"><h4>${esc(nm)}</h4>${us?`<p class="uso">🎯 ${esc(us)}</p>`:''}${rr&&rr.hint?`<p class="hint">${rr.hint}</p>`:''}<p>${esc(ds)}</p><small class="tip">${L('↻ Toque para ver detalhes','↻ Tap for details','↻ Toca para ver detalles')}</small>${buy}</div></div>`;
+  const back=`<div class="prod face back ${rr?rr.cls:''}"><div class="in"><div class="bh">${p.i?`<img src="img/${p.i}.webp" alt="" loading="lazy">`:''}<div><h4>${esc(nm)}</h4>${rr?`<span class="rar2">${rr.label}</span>`:''}</div></div>${(p.c===1)?`<p class="gen">🧬 <span class="gl">${L('Genética 100%: a melhor do jogo','100% genetics: the best in the game','Genética 100%: la mejor del juego')}</span><span class="gs">${L('Melhor genética do jogo','Best genetics in the game','La mejor genética del juego')}</span></p>`:''}${us?`<p class="uso">🎯 ${L('Ideal para','Best for','Ideal para')}: ${esc(us)}</p>`:''}<div class="full">${esc(ds)}${bio?`<div class="real"><b>${L('📖 Biografia rápida','📖 Quick bio','📖 Bio rápida')}</b>${esc(bio)}</div>`:''}</div><small class="tip">${L('↻ Toque para voltar','↻ Tap to go back','↻ Toca para volver')}</small>${buy}</div></div>`;
+  return `<div class="flip" tabindex="0" role="button" aria-label="${esc(nm)}: ${L('toque para ver detalhes','tap for details','toca para ver detalles')}"><div class="inner">${front}${back}</div></div>`;
 }
 // Hall da Fama mensal: texto do prêmio (mude aqui)
-const HALL_PREMIO = 'Os 3 maiores compradores do mês ganham um item + voucher de desconto!';
-const HALL_PREMIO_EN = 'The top 3 buyers of the month win an item + a discount voucher!';
+const HALL_PREMIO = 'Os 3 maiores compradores do mês ganham 1 dino OP à escolha!';
+const HALL_PREMIO_EN = 'The top 3 buyers of the month win 1 OP dino of their choice!';
 // Prêmios do Hall (códigos dos itens): 1º super raro, 2º bom, 3º mais barato
-const HALL_PREMIOS = ["n11", "n4", "n18"];
+const HALL_PREMIOS = ["n0", "n7", "n6"];
 // Voucher de desconto que cada um ganha junto com o item (1º, 2º, 3º)
 const HALL_VOUCHERS = [40,20,10];
 // Brinde que TODO cliente ganha em qualquer compra
-const BRINDE = "n12";
+const BRINDE = "";
 // Hall da Fama em breve: true = esconde ranking e prêmios e mostra só o aviso. false = volta tudo
 const HALL_EM_BREVE = true;
 function renderHall(){
   if(HALL_EM_BREVE){
-    $('hallSub').textContent=L('Um ranking mensal com prêmios para quem mais compra na loja está chegando.','A monthly ranking with prizes for the biggest buyers in the store is on the way.');
+    $('hallSub').textContent=L('Um ranking mensal com prêmios para quem mais compra na loja está chegando.','A monthly ranking with prizes for the biggest buyers in the store is on the way.','Llega un ranking mensual con premios para quienes más compran en la tienda.');
     ['hallPrize','hallGifts','hallBrinde'].forEach(id=>$(id).hidden=true);
-    $('hallBody').innerHTML=`<div class="hsoon"><b>⏳ ${L('Em breve','Coming soon')}</b><span>${L('Fique de olho! Logo mais você vai poder disputar o Top 1 do mês.','Stay tuned! Soon you will be able to compete for Top 1 of the month.')}</span></div>`;
+    $('hallBody').innerHTML=`<div class="hsoon"><b>⏳ ${L('Em breve','Coming soon','Muy pronto')}</b><span>${L('Fique de olho! Logo mais você vai poder disputar o Top 1 do mês.','Stay tuned! Soon you will be able to compete for Top 1 of the month.','¡Atento! Pronto podrás competir por el Top 1 del mes.')}</span></div>`;
     return;
   }
   const now=new Date(),fim=new Date(now.getFullYear(),now.getMonth()+1,1),dias=Math.ceil((fim-now)/864e5);
   const mes=now.toLocaleDateString(LOC(),{month:'long'});
-  $('hallSub').textContent=L(`Ranking de ${mes}: quem mais compra no mês. Termina em ${dias} ${dias===1?'dia':'dias'} e zera no dia 1º.`,`${mes} ranking: the biggest buyers of the month. Ends in ${dias} ${dias===1?'day':'days'} and resets on the 1st.`);
+  $('hallSub').textContent=L(`Ranking de ${mes}: quem mais compra no mês. Termina em ${dias} ${dias===1?'dia':'dias'} e zera no dia 1º.`,`${mes} ranking: the biggest buyers of the month. Ends in ${dias} ${dias===1?'day':'days'} and resets on the 1st.`,`Ranking de ${mes}: quienes más compran en el mes. Termina en ${dias} ${dias===1?'día':'días'} y se reinicia el día 1.`);
   $('hallPrize').textContent=L(HALL_PREMIO,HALL_PREMIO_EN);
   const lbl=L(['1º LUGAR','2º LUGAR','3º LUGAR'],['1st PLACE','2nd PLACE','3rd PLACE']),cls=['g1','g2','g3'];
   $('hallGifts').innerHTML=HALL_PREMIOS.map(byId).map((p,i)=>p?`<div class="gift ${cls[i]}"><b>${lbl[i]}</b>${p.i?`<img src="img/${p.i}.webp" alt="">`:''}<span>${esc(tx(p,'n'))}</span>${HALL_VOUCHERS[i]?`<em class="vch">+ voucher ${HALL_VOUCHERS[i]}% OFF</em>`:''}</div>`:'').join('');
-  const bz=byId(BRINDE);$('hallBrinde').innerHTML=bz?`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg> <b>${L('Toda compra ganha brinde:','Every order gets a free gift:')}</b> ${esc(tx(bz,'n'))}`:'';
+  const bz=byId(BRINDE);$('hallBrinde').innerHTML=bz?`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg> <b>${L('Toda compra ganha brinde:','Every order gets a free gift:','Cada compra lleva un regalo:')}</b> ${esc(tx(bz,'n'))}`:'';
   const crown='<svg viewBox="0 0 38 30"><path d="M3 24 1 6l10 8 8-12 8 12 10-8-2 18z" fill="#fbbf24"/><rect x="3" y="25" width="32" height="4" rx="2" fill="#f59e0b"/></svg>';
-  const qt=n=>`${n} ${n===1?L('compra','purchase'):L('compras','purchases')}`;
-  if(!ranking.length){$('hallBody').innerHTML=`<p class="hempty">${L('Ninguém pontuou neste mês ainda. Faça seu pedido e saia na frente.','Nobody has scored this month yet. Place your order and take the lead.')}</p>`;return}
+  const qt=n=>`${n} ${n===1?L('compra','purchase','compra'):L('compras','purchases','compras')}`;
+  if(!ranking.length){$('hallBody').innerHTML=`<p class="hempty">${L('Ninguém pontuou neste mês ainda. Faça seu pedido e saia na frente.','Nobody has scored this month yet. Place your order and take the lead.','Nadie ha puntuado este mes todavía. Haz tu pedido y toma la delantera.')}</p>`;return}
   const top=ranking.slice(0,3), rest=ranking.slice(3,10);
   $('hallBody').innerHTML=`<div class="podium">${top.map((x,i)=>`<div class="pod p${i+1}">${i===0?crown:''}<div class="pos">${ORD(i+1)}</div><div class="nick">${esc(x.nick)}</div><div class="qt">${qt(+x.pedidos||0)}</div></div>`).join('')}</div>`+
     (rest.length?`<div class="hlist">${rest.map((x,i)=>`<div class="hrow"><b>${ORD(i+4)}</b><span>${esc(x.nick)}</span><small>${qt(+x.pedidos||0)}</small></div>`).join('')}</div>`:'');
 }
 function renderHero(){
-  $('htrack').innerHTML=HERO.map(h0=>{const h=LANG==='en'&&h0.en?{...h0,...h0.en}:h0;return `<div class="hslide" style="--g1:${h.g[0]};--g2:${h.g[1]}"><div class="wrap"><div><small>${esc(h.tag)}</small><h2>${esc(h.t)} <em>${esc(h.em)}</em></h2><p>${esc(h.d)}</p>${h.href?`<a class="cta" href="${h.href}">${esc(h.btn)}</a>`:`<button class="cta" ${h.go?`data-go="${h.go}"`:h.add?`data-add="${h.add}"`:`data-cat="${h.cat}"`}>${esc(h.btn)}</button>`}</div>${h.phone?`<div class="hphone"><img src="${h.phone}" alt=""><span class="off">30% OFF</span></div>`:h.free?h.vid?`<video class="hfree hvid" src="img/${h.vid}" poster="img/${h.img[0]}.webp" autoplay muted playsinline preload="metadata" aria-hidden="true"></video>`:`<img class="hfree${h.wide?' hwide':''}${h.mob?' dsk':''}" src="img/${h.img[0]}.webp" alt="">${h.mob?`<img class="hfree mob" src="img/${h.mob}.webp" alt="">`:''}`:h.img.length>1?`<div class="collage">${h.img.map(i=>`<img src="img/${i}.webp" alt="">`).join('')}</div>`:`<figure><img src="img/${h.img[0]}.webp" alt=""></figure>`}</div></div>`}).join('');
+  $('htrack').innerHTML=HERO.map(h0=>{const h=LANG==='en'&&h0.en?{...h0,...h0.en}:LANG==='es'&&h0.es?{...h0,...h0.es}:h0;return `<div class="hslide" style="--g1:${h.g[0]};--g2:${h.g[1]}"><div class="wrap"><div><small>${esc(h.tag)}</small><h2>${esc(h.t)} <em>${esc(h.em)}</em></h2><p>${esc(h.d)}</p>${h.href?`<a class="cta" href="${h.href}">${esc(h.btn)}</a>`:`<button class="cta" ${h.go?`data-go="${h.go}"`:h.add?`data-add="${h.add}"`:`data-cat="${h.cat}"`}>${esc(h.btn)}</button>`}</div>${h.phone?`<div class="hphone"><img src="${h.phone}" alt=""><span class="off">30% OFF</span></div>`:h.free?h.vid?`<video class="hfree hvid" src="img/${h.vid}" poster="img/${h.img[0]}.webp" autoplay muted playsinline preload="metadata" aria-hidden="true"></video>`:`<img class="hfree${h.wide?' hwide':''}${h.mob?' dsk':''}" src="img/${h.img[0]}.webp" alt="">${h.mob?`<img class="hfree mob" src="img/${h.mob}.webp" alt="">`:''}`:h.img.length>1?`<div class="collage">${h.img.map(i=>`<img src="img/${i}.webp" alt="">`).join('')}</div>`:`<figure><img src="img/${h.img[0]}.webp" alt=""></figure>`}</div></div>`}).join('');
   $('hdots').innerHTML=HERO.map(()=>'<i></i>').join('');hdots();
 }
 function hdots(){const t=$('htrack'),i=Math.round(t.scrollLeft/(t.clientWidth||1));[...$('hdots').children].forEach((d,k)=>d.classList.toggle('on',k===i))}
 function renderDeals(){
   const list=DEALS.map(byId).filter(Boolean);
-  $('deals').innerHTML=list.map(p=>`<div class="deal">${card(p).replace(/<span class="tag">[^<]*<\/span>/,`<span class="tag">${L('OFERTA','DEAL')}</span>`)}</div>`).join('');
+  $('deals').innerHTML=list.map(p=>`<div class="deal">${card(p).replace(/<span class="tag">[^<]*<\/span>/,`<span class="tag">${L('OFERTA','DEAL','OFERTA')}</span>`)}</div>`).join('');
   $('dots').innerHTML=list.map(()=>'<i></i>').join('');dotsUpdate();
 }
 function dotsUpdate(){const t=$('deals'),n=t.children.length;if(!n)return;const w=t.children[0].offsetWidth+14;const i=Math.min(n-1,Math.round(t.scrollLeft/w));[...$('dots').children].forEach((d,k)=>d.classList.toggle('on',k===i))}
@@ -848,42 +875,42 @@ function renderGrid(){
   let shown=0;
   if(selCat===-2){
     const list=P.filter(p=>rarity(p)&&rarity(p).min>=9.99&&fpass(p)&&match(p,t)).sort((a,b)=>a.p-b.p);
-    $('catalog').innerHTML=list.length?`<div class="cat"><h3>${L('Os mais raros da loja','The rarest in the store')}</h3><div class="grid">${list.map(card).join('')}</div></div>`:`<p class="none">${L('Nenhum item encontrado.','No items found.')}</p>`;
-    $('count').textContent=`${list.length} ${L('itens','items')}`;return;
+    $('catalog').innerHTML=list.length?`<div class="cat"><h3>${L('Os mais raros da loja','The rarest in the store','Lo más raro de la tienda')}</h3><div class="grid">${list.map(card).join('')}</div></div>`:`<p class="none">${L('Nenhum item encontrado.','No items found.','No se encontraron ítems.')}</p>`;
+    $('count').textContent=`${list.length} ${L('itens','items','ítems')}`;return;
   }
   $('catalog').innerHTML = CATS.map((c,i)=>{
     if(selCat>=0&&selCat!==i) return '';
     const list=P.filter(p=>p.c===i&&fpass(p)&&match(p,t)).sort((a,b)=>a.p-b.p); // do mais barato pro mais caro
     shown+=list.length;
     const open=openCats.has(i)||selCat===i||!!t||!!selF;
-    return list.length?`<div class="cat"><button type="button" class="cathead" data-acc="${i}" aria-expanded="${open}" style="--kc:${CAT_INFO[i]?CAT_INFO[i][0]:'#8b5cf6'}"><span class="ct">${CAT_INFO[i]?`<span>${CAT_INFO[i][1]}</span>`:''}${esc(catName(i))}</span><span class="cn">${list.length} ${list.length===1?'item':L('itens','items')} <i aria-hidden="true">▾</i></span>${CAT_INFO[i]?`<span class="cd">${esc(L(CAT_INFO[i][2],CAT_INFO[i][3]))}</span>`:''}</button>${open?`<div class="grid">${list.map(card).join('')}</div>`:''}</div>`:'';
-  }).join('') || `<p class="none">${L('Nenhum item encontrado.','No items found.')}</p>`;
-  $('count').textContent = `${shown} ${shown===1?'item':L('itens','items')}`+(selF?` · ${flabel(selF)}`:'');
+    return list.length?`<div class="cat"><button type="button" class="cathead" data-acc="${i}" aria-expanded="${open}" style="--kc:${CAT_INFO[i]?CAT_INFO[i][0]:'#8b5cf6'}"><span class="ct">${CAT_INFO[i]?`<span>${CAT_INFO[i][1]}</span>`:''}${esc(catName(i))}</span><span class="cn">${list.length} ${list.length===1?'item':L('itens','items','ítems')} <i aria-hidden="true">▾</i></span>${CAT_INFO[i]?`<span class="cd">${esc(L(CAT_INFO[i][2],CAT_INFO[i][3],CAT_INFO[i][4]))}</span>`:''}</button>${open?`<div class="grid">${list.map(card).join('')}</div>`:''}</div>`:'';
+  }).join('') || `<p class="none">${L('Nenhum item encontrado.','No items found.','No se encontraron ítems.')}</p>`;
+  $('count').textContent = `${shown} ${shown===1?'item':L('itens','items','ítems')}`+(selF?` · ${flabel(selF)}`:'');
 }
 function renderDays(){
   const isOpen=d=>OPEN.includes(d.getDay())&&!remote.dias.has(key(d));
   if(!selDay) selDay = key(days.find(isOpen));
-  $('days').innerHTML = days.map(d=>{const k=key(d),open=isOpen(d);return `<button class="day" data-day="${k}" aria-pressed="${k===selDay}" ${open?'':'disabled'}><small>${(LANG==='en'?DOW_EN:DOW)[d.getDay()]}</small><b>${d.getDate()}</b><small>${open?d.toLocaleDateString(LOC(),{month:'short'}).replace('.',''):L('fechado','closed')}</small></button>`}).join('');
+  $('days').innerHTML = days.map(d=>{const k=key(d),open=isOpen(d);return `<button class="day" data-day="${k}" aria-pressed="${k===selDay}" ${open?'':'disabled'}><small>${(LANG==='en'?DOW_EN:LANG==='es'?DOW_ES:DOW)[d.getDay()]}</small><b>${d.getDate()}</b><small>${open?d.toLocaleDateString(LOC(),{month:'short'}).replace('.',''):L('fechado','closed','cerrado')}</small></button>`}).join('');
 }
 function renderSlots(){
   $('slots').innerHTML = Object.entries(hoursFor(selDay)).map(([per,hs])=>{
     const b=hs.map(h=>{const st=status(selDay,h);if(!owner&&st==='blocked')return '';return `<button class="slot ${st==='free'?'':st}" data-slot="${h}" aria-pressed="${selSlot===slotKey(selDay,h)}" ${st==='busy'?'disabled':''}>${h}</button>`}).join('');
-    return `<p class="period">${LANG==='en'?(PER_EN[per]||'Late night (until 2 AM the next day)'):per}</p><div class="slots">${b||`<span class="none">${L('Sem horários livres.','No free slots.')}</span>`}</div>`;
+    return `<p class="period">${LANG==='en'?(PER_EN[per]||'Late night (midnight to 5:30 AM the next day)'):LANG==='es'?(PER_ES[per]||'Madrugada (de 0h a 5:30 del día siguiente)'):per}</p><div class="slots">${b||`<span class="none">${L('Sem horários livres.','No free slots.','Sin horarios libres.')}</span>`}</div>`;
   }).join('');
 }
 function renderCart(){
   const ids = Object.keys(cart).filter(k=>cart[k]>0);
   const tot = Math.round(ids.reduce((a,k)=>a+cart[k]*byId(k).p,0)*100)/100;
   const n = ids.reduce((a,k)=>a+cart[k],0);
-  $('items').innerHTML = ids.length? ids.map(k=>{const p=byId(k);return `<div class="item"><span>${esc(tx(p,'n'))}</span><span class="qty"><button data-dec="${k}" aria-label="Menos">−</button>${cart[k]}<button data-inc="${k}" aria-label="Mais">+</button></span><span class="price">${brl(p.p*cart[k])}</span></div>`}).join('')+(byId(BRINDE)?`<div class="cartgift">🎁 ${L('Brinde grátis','Free gift')}: ${esc(tx(byId(BRINDE),'n'))}</div>`:'') : `<p class="empty">${L('Seu carrinho está vazio.','Your cart is empty.')}</p>`;
+  $('items').innerHTML = ids.length? ids.map(k=>{const p=byId(k);return `<div class="item"><span>${esc(tx(p,'n'))}</span><span class="qty"><button data-dec="${k}" aria-label="Menos">−</button>${cart[k]}<button data-inc="${k}" aria-label="Mais">+</button></span><span class="price">${brl(p.p*cart[k])}</span></div>`}).join('')+(byId(BRINDE)?`<div class="cartgift">🎁 ${L('Brinde grátis','Free gift','Regalo')}: ${esc(tx(byId(BRINDE),'n'))}</div>`:'') : `<p class="empty">${L('Seu carrinho está vazio.','Your cart is empty.','Tu carrito está vacío.')}</p>`;
   $('total').textContent = brl(tot);
-  $('mobTotal').textContent = `${n} ${n===1?'item':L('itens','items')} · ${brl(tot)}`;
+  $('mobTotal').textContent = `${n} ${n===1?'item':L('itens','items','ítems')} · ${brl(tot)}`;
   const w=$('when');
-  if(selSlot){const [d,h]=selSlot.split(' ');const dt=new Date(d+'T12:00');w.className='when';w.textContent=L(`Entrega: ${dt.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}, às ${h}`,`Delivery: ${dt.toLocaleDateString('en-US',{weekday:'long',day:'numeric',month:'long'})}, at ${h} (Brasília time)`)}
-  else{w.className='when no';w.textContent=L('Nenhum horário escolhido ainda.','No time slot picked yet.')}
+  if(selSlot){const [d,h]=selSlot.split(' ');const dt=new Date(d+'T12:00');w.className='when';w.textContent=L(`Entrega: ${dt.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}, às ${h}`,`Delivery: ${dt.toLocaleDateString('en-US',{weekday:'long',day:'numeric',month:'long'})}, at ${h} (Brasília time)`,`Entrega: ${dt.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})}, a las ${h} (hora de Brasilia)`)}
+  else{w.className='when no';w.textContent=L('Nenhum horário escolhido ainda.','No time slot picked yet.','Aún no elegiste un horario.')}
   const name=nickVal();
-  const miss = !ids.length?L('Adicione pelo menos um item.','Add at least one item.'):!selSlot?L('Escolha um horário de entrega.','Pick a delivery time.'):!name?L('Informe seu nick no jogo.','Enter your in-game nick.'):name.length<3?L('O nick precisa ter pelo menos 3 letras.','Your nick must have at least 3 characters.'):!$('cNickOk').checked?L('Confirme que o nick está igual ao do jogo.','Confirm your nick matches the game.'):'';
-  $('payBtn').disabled=!!miss; $('why').textContent=miss||L('Você paga pelo app do seu banco em segundos.','You pay through a Brazilian bank app (Pix) in seconds.');
+  const miss = !ids.length?L('Adicione pelo menos um item.','Add at least one item.','Agrega al menos un ítem.'):!selSlot?L('Escolha um horário de entrega.','Pick a delivery time.','Elige un horario de entrega.'):!name?L('Informe seu nick no jogo.','Enter your in-game nick.','Escribe tu nick del juego.'):name.length<3?L('O nick precisa ter pelo menos 3 letras.','Your nick must have at least 3 characters.','Tu nick debe tener al menos 3 caracteres.'):!$('cNickOk').checked?L('Confirme que o nick está igual ao do jogo.','Confirm your nick matches the game.','Confirma que tu nick es igual al del juego.'):'';
+  $('payBtn').disabled=!!miss; $('why').textContent=miss||L('Você paga pelo app do seu banco em segundos.','You pay through a Brazilian bank app (Pix) in seconds.','Pagas con Pix (app de banco brasileño) en segundos.');
   return {ids,tot};
 }
 function nickVal(){
@@ -895,10 +922,17 @@ function nickVal(){
 function nickHint(){
   const v=$('cName').value.trim(), n=nickVal(), h=$('nickHint');
   if(v&&n!==v.replace(/\s+/g,' ')){h.className='nickhint ok';h.innerHTML=L('✓ Você já está no Hall da Fama como <b>'+esc(n)+'</b>. Vamos usar esse nick.','✓ You are already in the Hall of Fame as <b>'+esc(n)+'</b>. We\'ll use that nick.')}
-  else{h.className='nickhint';h.innerHTML=L('Escreva <b>exatamente</b> como aparece no servidor. É com esse nick que você recebe a entrega e aparece no Hall da Fama.','Type it <b>exactly</b> as it shows on the server. This is the nick that gets the delivery and shows in the Hall of Fame.')}
+  else{h.className='nickhint';h.innerHTML=L('Escreva <b>exatamente</b> como aparece no servidor. É com esse nick que você recebe a entrega e aparece no Hall da Fama.','Type it <b>exactly</b> as it shows on the server. This is the nick that gets the delivery and shows in the Hall of Fame.','Escríbelo <b>exactamente</b> como aparece en el servidor. Con ese nick recibes la entrega y apareces en el Salón de la Fama.')}
 }
 function all(){renderCats();renderGrid();renderDays();renderSlots();renderCart();renderTix()}
 
+// ===== CARTÃO FIDELIDADE: a cada FIDEL.meta compras, 1 item grátis (guardado neste celular; o dono confere no WhatsApp)
+const FIDEL={meta:5,premio:'1 item grátis de até R$ 10',premioEn:'1 free item up to R$ 10',premioEs:'1 ítem gratis de hasta R$ 10'};
+const fidList=()=>store.get('fidel_pedidos',[]);
+function renderFid(){const n=fidList().length%FIDEL.meta,box=$('fidStamps');if(!box)return;
+  box.innerHTML=Array.from({length:FIDEL.meta},(_,i)=>i<FIDEL.meta-1?`<span class="st ${i<n?'on':''}">${i<n?'✓':i+1}</span>`:`<span class="st gift ${n===FIDEL.meta-1?'next':''}"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span>`).join('');
+  const falta=FIDEL.meta-n;$('fidMsg').textContent=L(`Cada compra vale 1 carimbo. Na ${FIDEL.meta}ª você ganha ${FIDEL.premio}. ${n?`Você já tem ${n} de ${FIDEL.meta}: falta${falta>1?'m':''} ${falta}.`:'Comece hoje!'}`,`Every purchase is 1 stamp. On purchase number ${FIDEL.meta} you get ${FIDEL.premioEn}. ${n?`You have ${n} of ${FIDEL.meta}.`:'Start today!'}`,`Cada compra vale 1 sello. En la compra ${FIDEL.meta} ganas ${FIDEL.premioEs}. ${n?`Ya tienes ${n} de ${FIDEL.meta}.`:'¡Empieza hoy!'}`)}
+function fidAdd(txid){const l=fidList();if(!l.includes(txid)){l.push(txid);store.set('fidel_pedidos',l)}renderFid();const n=l.length;return {n:((n-1)%FIDEL.meta)+1,done:n%FIDEL.meta===0,code:'FID'+txid.slice(3)}}
 // Pix "copia e cola" no padrão BR Code (EMV) do Banco Central, com CRC16
 const f=(id,v)=>id+String(v.length).padStart(2,'0')+v;
 const ascii=s=>s.normalize('NFD').replace(/[^\x20-\x7E]/g,'');
@@ -914,11 +948,11 @@ async function openPay(){
   const txid=again?myRes.txid:'PED'+Date.now().toString(36).toUpperCase();
   const [rd,rh]=selSlot.split(' ');
   if(!again){
-  const btn=$('payBtn');btn.disabled=true;$('why').textContent=L('Reservando seu horário...','Booking your time slot...');
+  const btn=$('payBtn');btn.disabled=true;$('why').textContent=L('Reservando seu horário...','Booking your time slot...','Reservando tu horario...');
   const res=await reservar({pedido:txid,data:rd,hora:rh,nick:nickVal(),servidor:$('cServer').value.trim(),whatsapp:$('cPhone').value.trim(),hall:$('cHall').checked,itens:ids.map(k=>`${cart[k]}x ${byId(k).n}`).join('; ')+(byId(BRINDE)?` + BRINDE: ${byId(BRINDE).n}`:''),total:tot});
   if(!res.ok){
-    if(res.erro==='ocupado'){remote.ocupados.add(selSlot);selSlot=null;renderSlots();renderCart();$('why').textContent=L('Esse horário acabou de ser reservado por outra pessoa. Escolha outro.','Someone just booked that time slot. Please pick another one.');$('agenda').scrollIntoView({behavior:'smooth'})}
-    else{renderCart();$('why').textContent=L('Não foi possível reservar agora. Verifique sua internet e tente de novo.','Could not book right now. Check your internet and try again.')}
+    if(res.erro==='ocupado'){remote.ocupados.add(selSlot);selSlot=null;renderSlots();renderCart();$('why').textContent=L('Esse horário acabou de ser reservado por outra pessoa. Escolha outro.','Someone just booked that time slot. Please pick another one.','Alguien acaba de reservar ese horario. Elige otro.');$('agenda').scrollIntoView({behavior:'smooth'})}
+    else{renderCart();$('why').textContent=L('Não foi possível reservar agora. Verifique sua internet e tente de novo.','Could not book right now. Check your internet and try again.','No se pudo reservar ahora. Revisa tu internet e inténtalo de nuevo.')}
     return;
   }
   myRes={slot:selSlot,txid};booked.add(selSlot);store.set('booked',[...booked]);
@@ -926,12 +960,12 @@ async function openPay(){
   renderCart();
   const code=pixPayload(tot,txid);
   let qrSvg='';
-  try{const qr=qrcode(0,'M');qr.addData(code);qr.make();qrSvg=qr.createSvgTag({cellSize:4,margin:0,scalable:true})}catch(e){qrSvg=`<p style="color:#333">${L('Não foi possível gerar o QR. Use o copia e cola.','Could not create the QR code. Use the copy-and-paste code.')}</p>`}
-  $('dlgBody').innerHTML=`<h2>${L('Pague '+brl(tot)+' no Pix','Pay '+brl(tot)+' with Pix')}</h2><p class="why" style="text-align:left">${L('Abra o app do banco, escolha Pix e escaneie o código. No celular, toque em copiar e cole no app.','Open your bank app, choose Pix and scan the code. On a phone, tap copy and paste it in the app.')}</p><div class="qr">${qrSvg}</div><div class="code" id="code"></div><div class="btns"><button class="pay" id="copy">${L('Copiar código Pix','Copy Pix code')}</button><button class="ghost" id="paid">${L('Já paguei','I\'ve paid')}</button><button class="ghost" id="cancel">${L('Pagar depois','Pay later')}</button></div><p class="timer" id="timer"></p>`;
+  try{const qr=qrcode(0,'M');qr.addData(code);qr.make();qrSvg=qr.createSvgTag({cellSize:4,margin:0,scalable:true})}catch(e){qrSvg=`<p style="color:#333">${L('Não foi possível gerar o QR. Use o copia e cola.','Could not create the QR code. Use the copy-and-paste code.','No se pudo crear el QR. Usa el código copia y pega.')}</p>`}
+  $('dlgBody').innerHTML=`<h2>${L('Pague '+brl(tot)+' no Pix','Pay '+brl(tot)+' with Pix','Paga '+brl(tot)+' con Pix')}</h2><p class="why" style="text-align:left">${L('Abra o app do banco, escolha Pix e escaneie o código. No celular, toque em copiar e cole no app.','Open your bank app, choose Pix and scan the code. On a phone, tap copy and paste it in the app.','Abre la app de tu banco, elige Pix y escanea el código. En el celular, toca copiar y pégalo en la app.')}</p><div class="qr">${qrSvg}</div><div class="code" id="code"></div><div class="btns"><button class="pay" id="copy">${L('Copiar código Pix','Copy Pix code','Copiar código Pix')}</button><button class="ghost" id="paid">${L('Já paguei','I\'ve paid','Ya pagué')}</button><button class="ghost" id="cancel">${L('Pagar depois','Pay later','Pagar después')}</button></div><p class="timer" id="timer"></p>`;
   $('code').textContent=code;
   let left=600; clearInterval(tick);
-  const t=()=>{$('timer').textContent=`${L('Código válido por','Code valid for')} ${Math.floor(left/60)}:${String(left%60).padStart(2,'0')} · ${L('pedido','order')} ${txid}`;if(left--<=0){clearInterval(tick);$('timer').textContent=L('Código expirado. Volte e gere outro.','Code expired. Go back and create a new one.')}};t();tick=setInterval(t,1000);
-  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(code);$('copy').textContent=L('Código copiado','Code copied')}catch(e){const r=document.createRange();r.selectNodeContents($('code'));getSelection().removeAllRanges();getSelection().addRange(r);$('copy').textContent=L('Selecionado: copie manualmente','Selected: copy it manually')}};
+  const t=()=>{$('timer').textContent=`${L('Código válido por','Code valid for','Código válido por')} ${Math.floor(left/60)}:${String(left%60).padStart(2,'0')} · ${L('pedido','order','pedido')} ${txid}`;if(left--<=0){clearInterval(tick);$('timer').textContent=L('Código expirado. Volte e gere outro.','Code expired. Go back and create a new one.','Código vencido. Vuelve y genera otro.')}};t();tick=setInterval(t,1000);
+  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(code);$('copy').textContent=L('Código copiado','Code copied','Código copiado')}catch(e){const r=document.createRange();r.selectNodeContents($('code'));getSelection().removeAllRanges();getSelection().addRange(r);$('copy').textContent=L('Selecionado: copie manualmente','Selected: copy it manually','Seleccionado: cópialo manualmente')}};
   $('cancel').onclick=()=>{clearInterval(tick);$('dlg').close()};
   $('dlg').oncancel=e=>e.preventDefault();
   $('paid').onclick=()=>{
@@ -940,13 +974,15 @@ async function openPay(){
     const nick=nickVal(), srv=$('cServer').value.trim(), quando=`${dt.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})}, às ${h}`;
     const lista=ids.map(k=>`${cart[k]}x ${byId(k).n}`).join('\n')+(byId(BRINDE)?`\n🎁 Brinde: ${byId(BRINDE).n}`:'');
     const quandoEn=`${dt.toLocaleDateString('en-US',{weekday:'long',day:'numeric',month:'long'})}, at ${h}`;
-    const msg=`Olá! Fiz o pedido ${txid} e paguei ${tot.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})} no Pix.\n${lista}\nNick: ${nick}\nServidor: ${srv||'-'}\nEntrega: ${quando}${LANG==='en'?'\nIdioma do cliente: inglês':''}\n(segue o comprovante)`;
-    $('dlgBody').innerHTML=`<div class="ok"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="var(--pix)"/><path d="M42 20v24l14 8" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 style="margin:10px 0 6px">${L('Pedido reservado','Order booked')}</h2><p id="okMsg"></p><p class="why">${L((AGENDA_URL?'O vendedor confere o Pix e confirma sua entrega.':'O vendedor confere o Pix e confirma o horário da entrega pelo WhatsApp.')+' Envie o comprovante pelo WhatsApp para agilizar.','The seller checks the Pix payment and confirms your delivery. Send the receipt on WhatsApp to speed things up.')}</p><div class="btns"><a class="pay" id="wa" style="text-decoration:none" target="_blank" rel="noopener">${L('Enviar comprovante no WhatsApp','Send receipt on WhatsApp')}</a><button class="ghost" id="again">${L('Fazer outro pedido','Place another order')}</button></div><p class="why">${L('WhatsApp do vendedor','Seller\'s WhatsApp')}: +${OWNER_WA}</p></div>`;
-    $('okMsg').textContent=L(`Valeu, ${nick}! Entrega ${quando}. Fique online nesse horário.`,`Thanks, ${nick}! Delivery ${quandoEn} (Brasília time). Be online at that time.`);
+    const msg=`Olá! Fiz o pedido ${txid} e paguei ${tot.toLocaleString('pt-BR',{style:'currency',currency:'BRL'})} no Pix.\n${lista}\nNick: ${nick}\nServidor: ${srv||'-'}\nEntrega: ${quando}${LANG==='en'?'\nIdioma do cliente: inglês':LANG==='es'?'\nIdioma do cliente: espanhol':''}\n(segue o comprovante)`;
+    $('dlgBody').innerHTML=`<div class="ok"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="var(--pix)"/><path d="M42 20v24l14 8" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><h2 style="margin:10px 0 6px">${L('Pedido reservado','Order booked','Pedido reservado')}</h2><p id="okMsg"></p><p class="why">${L((AGENDA_URL?'O vendedor confere o Pix e confirma sua entrega.':'O vendedor confere o Pix e confirma o horário da entrega pelo WhatsApp.')+' Envie o comprovante pelo WhatsApp para agilizar.','The seller checks the Pix payment and confirms your delivery. Send the receipt on WhatsApp to speed things up.','El vendedor revisa el Pix y confirma tu entrega. Envía el comprobante por WhatsApp para agilizar.')}</p><div class="btns"><a class="pay" id="wa" style="text-decoration:none" target="_blank" rel="noopener">${L('Enviar comprovante no WhatsApp','Send receipt on WhatsApp','Enviar comprobante por WhatsApp')}</a><button class="ghost" id="again">${L('Fazer outro pedido','Place another order','Hacer otro pedido')}</button></div><p class="why">${L('WhatsApp do vendedor','Seller\'s WhatsApp','WhatsApp del vendedor')}: +${OWNER_WA}</p></div>`;
+    $('okMsg').textContent=L(`Valeu, ${nick}! Entrega ${quando}. Fique online nesse horário.`,`Thanks, ${nick}! Delivery ${quandoEn} (Brasília time). Be online at that time.`,`¡Gracias, ${nick}! Entrega ${dt.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})}, a las ${h} (hora de Brasilia). Conéctate a esa hora.`);
     const won=TIX_TYPES.filter(t=>ids.some(k=>t.cats.includes(byId(k).c))).map(t=>({t,code:txid+'-'+t.s}));
     {const tk=store.get('roleta_tickets',[]);won.forEach(w=>{if(!tk.includes(w.code))tk.push(w.code)});store.set('roleta_tickets',tk);renderTix()}
-    $('okMsg').insertAdjacentHTML('afterend',won.map(w=>`<a class="vchip" href="roleta/?r=${w.t.k}#voucher-${w.code}">${w.t.ic} ${L('Você ganhou 1 ticket da roleta de','You won 1 ticket for the')} ${L(w.t.n,w.t.en)}${L('',' wheel')}: <b>${w.code}</b><span>${L('Toque para girar','Tap to spin')}</span></a>`).join(''));
-    $('wa').href='https://wa.me/'+OWNER_WA+'?text='+encodeURIComponent(msg+(won.length?`\nTickets da roleta: ${won.map(w=>w.code+' ('+w.t.n+')').join(', ')}`:''));
+    $('okMsg').insertAdjacentHTML('afterend',won.map(w=>`<a class="vchip" href="roleta/?r=${w.t.k}#voucher-${w.code}">${w.t.ic} ${L('Você ganhou 1 ticket da roleta de','You won 1 ticket for the','Ganaste 1 ticket de la ruleta de')} ${L(w.t.n,w.t.en,w.t.es)}${L('',' wheel','')}: <b>${w.code}</b><span>${L('Toque para girar','Tap to spin','Toca para girar')}</span></a>`).join(''));
+    const fd=fidAdd(txid);
+    $('okMsg').insertAdjacentHTML('afterend',fd.done?`<a class="vchip fidchip" href="#fidelidade">${L('Você completou '+FIDEL.meta+' compras! Ganhou '+FIDEL.premio,'You completed '+FIDEL.meta+' purchases! You won '+FIDEL.premioEn,'¡Completaste '+FIDEL.meta+' compras! Ganaste '+FIDEL.premioEs)}: <b>${fd.code}</b><span>${L('Mande este código no WhatsApp','Send this code on WhatsApp','Envía este código por WhatsApp')}</span></a>`:`<p class="fidline">${L('Cartão fidelidade','Loyalty card','Tarjeta de fidelidad')}: <b>${fd.n}/${FIDEL.meta}</b> ${L('compras','purchases','compras')}</p>`);
+    $('wa').href='https://wa.me/'+OWNER_WA+'?text='+encodeURIComponent(msg+(won.length?`\nTickets da roleta: ${won.map(w=>w.code+' ('+w.t.n+')').join(', ')}`:'')+(fd.done?`\n🎁 Cartão fidelidade completo (${FIDEL.meta} compras)! Quero meu prêmio: ${FIDEL.premio}. Código ${fd.code}`:`\nCartão fidelidade: ${fd.n}/${FIDEL.meta}`));
     $('again').onclick=()=>{Object.keys(cart).forEach(k=>delete cart[k]);selSlot=null;myRes=null;$('dlg').close();all()};
   };
   $('dlg').showModal();
@@ -962,7 +998,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.clear){if(b.dataset.clear==='cat')selCat=-1;else selF='';renderCats();renderGrid();return}
   if(b.dataset.f!==undefined){selF=selF===b.dataset.f?'':b.dataset.f;if(selF)selCat=-1;fopen=false;renderCats();renderGrid();$('catalog').scrollIntoView({block:'start'})}
   else if(b.dataset.cat){selCat=+b.dataset.cat;fopen=false;renderCats();renderGrid();$('catalog').scrollIntoView({block:'start'})}
-  else if(b.dataset.add){cart[b.dataset.add]=(cart[b.dataset.add]||0)+1;b.classList.add('on');b.textContent='✓ '+cart[b.dataset.add]+L(' no carrinho',' in cart');renderCart()}
+  else if(b.dataset.add){cart[b.dataset.add]=(cart[b.dataset.add]||0)+1;b.classList.add('on');b.textContent='✓ '+cart[b.dataset.add]+L(' no carrinho',' in cart',' en el carrito');renderCart()}
   else if(b.dataset.inc){cart[b.dataset.inc]++;renderGrid();renderCart()}
   else if(b.dataset.dec){cart[b.dataset.dec]--;if(cart[b.dataset.dec]<=0)delete cart[b.dataset.dec];renderGrid();renderCart()}
   else if(b.dataset.day){selDay=b.dataset.day;renderDays();renderSlots()}
@@ -971,11 +1007,11 @@ document.addEventListener('click',e=>{
     else selSlot=selSlot===k?null:k;
     renderSlots();renderCart()}
 });
-$('ownerBtn').onclick=()=>{owner=!owner;$('ownerBtn').setAttribute('aria-pressed',owner);$('ownerBtn').textContent=owner?L('Sair do modo dono','Exit owner mode'):L('Modo dono: editar horários','Owner mode: edit times');$('app').classList.toggle('isowner',owner);renderSlots()};
+$('ownerBtn').onclick=()=>{owner=!owner;$('ownerBtn').setAttribute('aria-pressed',owner);$('ownerBtn').textContent=owner?L('Sair do modo dono','Exit owner mode','Salir del modo dueño'):L('Modo dono: editar horários','Owner mode: edit times','Modo dueño: editar horarios');$('app').classList.toggle('isowner',owner);renderSlots()};
 $('cName').oninput=()=>{nickHint();renderCart();store.set('nick',$('cName').value.trim())};
 $('cNickOk').onchange=renderCart;
 {const sv=store.get('nick','');if(sv&&!$('cName').value)$('cName').value=sv}
-renderHero();renderHall();renderTix();
+renderHero();renderHall();renderTix();renderFid();
 $('tixBtn').onclick=e=>{e.preventDefault();openTix()};$('tixClose').onclick=()=>$('tixDlg').close();$('tixDlg').onclick=e=>{if(e.target===$('tixDlg'))$('tixDlg').close()};
 {const t=$('htrack');let cur=0,deb;const go=d=>{const n=HERO.length;cur=(cur+d+n)%n;t.scrollTo({left:cur*t.clientWidth,behavior:'smooth'})};
 let hold=false,last=Date.now(),auto=false;
@@ -1001,31 +1037,31 @@ if(AGENDA_URL){$('ownerBtn').hidden=true;syncAgenda();setInterval(syncAgenda,600
 function renderSrv(){
   const sel=document.getElementById('cServer'), list=document.getElementById('srvList');
   const keep=sel.value;[...sel.options].slice(1).forEach(o=>o.remove());list.innerHTML='';
-  const CP=L('Copiar nome','Copy name');
+  const CP=L('Copiar nome','Copy name','Copiar nombre');
   SERVERS.forEach(n=>{
     const o=document.createElement('option');o.value=n;o.textContent=n;sel.appendChild(o);
     const d=document.createElement('div');d.className='srv';
     const b=document.createElement('b');b.textContent=n;
     const btn=document.createElement('button');btn.type='button';btn.textContent=CP;
     btn.onclick=async()=>{try{await navigator.clipboard.writeText(n)}catch(e){const t=document.createElement('textarea');t.value=n;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(_){}t.remove()}
-      btn.textContent=L('Copiado ✓','Copied ✓');btn.classList.add('ok');setTimeout(()=>{btn.textContent=CP;btn.classList.remove('ok')},1800)};
+      btn.textContent=L('Copiado ✓','Copied ✓','Copiado ✓');btn.classList.add('ok');setTimeout(()=>{btn.textContent=CP;btn.classList.remove('ok')},1800)};
     d.append(b,btn);list.appendChild(d);
   });
   sel.value=keep;if(SERVERS.length===1)sel.value=SERVERS[0];
-  document.getElementById('joinHelp').href='https://wa.me/'+OWNER_WA+'?text='+encodeURIComponent(L('Olá! Preciso de ajuda para entrar no servidor.','Hi! I need help joining the server.'));
+  document.getElementById('joinHelp').href='https://wa.me/'+OWNER_WA+'?text='+encodeURIComponent(L('Olá! Preciso de ajuda para entrar no servidor.','Hi! I need help joining the server.','¡Hola! Necesito ayuda para entrar al servidor.'));
 }
 // Troca de idioma: textos fixos da página (data-en) + tudo que é desenhado pelo script
 function applyLang(){
-  document.documentElement.lang=L('pt-BR','en');
-  document.querySelectorAll('[data-en]').forEach(el=>{if(el.dataset.pt===undefined)el.dataset.pt=el.innerHTML;el.innerHTML=LANG==='en'?el.dataset.en:el.dataset.pt});
-  document.querySelectorAll('[data-en-ph]').forEach(el=>{if(el.dataset.ptPh===undefined)el.dataset.ptPh=el.placeholder;el.placeholder=LANG==='en'?el.dataset.enPh:el.dataset.ptPh});
-  $('langBtn').innerHTML=`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg> `+L('English','Português');$('langBtn').setAttribute('aria-label',L('Switch to English','Mudar para português'));
-  $('ownerBtn').textContent=owner?L('Sair do modo dono','Exit owner mode'):L('Modo dono: editar horários','Owner mode: edit times');
-  $('waSupport').href='https://wa.me/'+OWNER_WA+'?text='+encodeURIComponent(L('Olá! Vim pela loja e preciso de ajuda.','Hi! I came from the store and need help.'));
+  document.documentElement.lang=L('pt-BR','en','es');
+  document.querySelectorAll('[data-en]').forEach(el=>{if(el.dataset.pt===undefined)el.dataset.pt=el.innerHTML;el.innerHTML=LANG==='en'?el.dataset.en:LANG==='es'?(el.dataset.es||el.dataset.en):el.dataset.pt});
+  document.querySelectorAll('[data-en-ph]').forEach(el=>{if(el.dataset.ptPh===undefined)el.dataset.ptPh=el.placeholder;el.placeholder=LANG==='en'?el.dataset.enPh:LANG==='es'?(el.dataset.esPh||el.dataset.enPh):el.dataset.ptPh});
+  $('langBtn').innerHTML=`<svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg> `+L('English','Español','Português');$('langBtn').setAttribute('aria-label',L('Switch to English','Cambiar a español','Mudar para português'));
+  $('ownerBtn').textContent=owner?L('Sair do modo dono','Exit owner mode','Salir del modo dueño'):L('Modo dono: editar horários','Owner mode: edit times','Modo dueño: editar horarios');
+  $('waSupport').href='https://wa.me/'+OWNER_WA+'?text='+encodeURIComponent(L('Olá! Vim pela loja e preciso de ajuda.','Hi! I came from the store and need help.','¡Hola! Vengo de la tienda y necesito ayuda.'));
   renderSrv();
 }
-$('langBtn').onclick=()=>{LANG=LANG==='en'?'pt':'en';store.set('lang',LANG);applyLang();const t=$('htrack'),sl=t.scrollLeft;renderHero();t.scrollLeft=sl;renderHall();nickHint();all()};
-applyLang();nickHint();if(LANG==='en')all();
+$('langBtn').onclick=()=>{LANG=LANG==='pt'?'en':LANG==='en'?'es':'pt';store.set('lang',LANG);applyLang();renderFid();const t=$('htrack'),sl=t.scrollLeft;renderHero();t.scrollLeft=sl;renderHall();nickHint();all()};
+applyLang();nickHint();if(LANG!=='pt')all();
 }
 </script>
 <script>{const h=document.getElementById('hSearch');h&&(h.onclick=e=>{e.preventDefault();const q=document.getElementById('q');document.getElementById('catalogo').scrollIntoView({behavior:'smooth'});q&&setTimeout(()=>q.focus(),400)});
